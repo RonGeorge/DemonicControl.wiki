@@ -113,6 +113,7 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 ### Quest Commands
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
+- `Curator`: You should use `#navto curator` to get to the Curator and then after you pick up a shard, use `#quest Curator` to hand them in.
 - `Bear`: Automates the "Bear" quest that starts in Holtburg.
 - `Doll`: Automates the "Doll" quest, which starts next to Bear.
 - `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts. Use `#navto golem` to run through the fachub to the area to kill the golems.
