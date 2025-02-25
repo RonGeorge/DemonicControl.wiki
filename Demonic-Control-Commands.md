@@ -123,7 +123,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 
 ## Navigation Keywords
 ### General Navigation
-These keywords are used for general navigation and can be used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
+These keywords are used for general navigation are used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
 - `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
 - `Varetha`: Navigates to Varetha.
