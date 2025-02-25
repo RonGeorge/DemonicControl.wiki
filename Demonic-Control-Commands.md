@@ -4,27 +4,32 @@ All commands are prefixed with `#` and are case insensitive.
 
 ## Demonic Configuration Settings
 
-`#demonset <setting> <keyword>` * this is how you change settings that will be persistent across your characters.
+`#demonset <setting> <keyword>`: This is how you change settings that will be persistent across your characters.
 
-* `#demonset config` * this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that you are using `Demonic11.utl`for your loot profile.
-* `#demonset fellowname <name>` * this is the command to set a custome name for your Fellowship when its created. This is `Demonic` by default.
-* `#demonset lootprofile <name>` * this is the command to set a custom name for your Loot Profile when its created. This is `Demonic11` by default.
-* `#demonset fastloot <name>` * this is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
-* `#demonset persistent <true/false>` * this is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
+* `#demonset config`: This is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11`: Means that you are using `Demonic11.utl`for your loot profile.
+* `#demonset fellowname <name>`: This is the command to set a custome name for your Fellowship when its created. This is `Demonic` by default. Example, `#demonset fellowname Rugrats` will set the name of your fellowship to `Rugrats`.
+* `#demonset lootprofile <name>`: This is the command to set a custom name for your Loot Profile when its created. This is `Demonic11` by default. Example, `#demonset lootprofile Dragon9`will set the loot profile to `Dragon9.utl`.
+* `#demonset fastloot <name>`: This is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
+* `#demonset persistent <true/false>`: This is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
 
-## Special One Word Commands
+## One Word Commands
 
 All these commands begin with `#`. These commands could be used for testing and they might be moved to action at a later date.
 
+* `check`: Checks to see what quests are available. `checkg` Checks blank augmentation gem timers. `checku` Updates the Quest timers.
 * `skillcheck`: This checks all of your character's augmentations xp and luminance against the totals you should have at the end of all augments.
 * `spellcheck`: This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
-* `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw).
+* `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw). You can find my autopack profiles [in this folder in the repository](https://github.com/RonGeorge/DemonicControl/tree/main/lootprofilesformovingandautopack)
 * `DPS`: Calculates the DPS of the selected melee weapon.
 * `FindGroup`: Finds a group to join by scanning all characters around you if you are not in one already.
 * `id`: This begins ID'ing every object in your inventory and clears bugged items.
 * `Gamble`: This will run you to the Gambling hut on Dino island and begin feeding it low stakes tokens.
 * `DD`: Will tell everyone to drop the _selected item_ from your inventory.
 * `Reveal`: Reveals all hidden Aetheria in your inventory.
+* `jump <heading> <shift: true/false> <milliseconds>`: Issues a jump command. Example, `#jump 700 false 1000`
+* `Echo`: Echoes a message in chat.
+* `Refill`: Refills summons.
+* `Where`: Displays the character's current location.
 
 ### Muling and Sorting
 
@@ -71,11 +76,11 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `AFK`: Sets the character to AFK mode.
 * `Select`: Selects an object.
 * `Recomp`: Goes to Haven and recomps at Jeeves.
-* `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
+* `Face <Direction>`: Faces the character in a specified direction (e.g., East, North).
 * `UCV`: Use the closest vendor.
 * `Tap Jump`: Performs a tap jump.
 * `ReadContracts`: Reads contracts in the inventory.
-* `Fellow`: Creates a Fellowship using the _name_ in configuration settings and invites your other accounts.
+
 * `Drop`: Drops the _targeted_item from your inventory.
 * `Critcheck`: Checks the critical hit chance of the selected target. Property 147.
 * `Unlock`: Attempts to unlock the closest door by trying it and debuffing it if needed.
@@ -92,15 +97,8 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `Junk`: DANGER! This will throw items away from your inventory, including all keys except T11 keys. This will also throw away those random items you get from Quests.
 * `Food`: This checks to see what 10k consumables are missing.
 * `Coords`: Displays the character's current coordinates.
-* `Refill`: Refills summons.
-* `Equip`: Equips specified items.
-* `Mode`: Sets the character's mode (e.g., combat, peace).
-* `QuestCheck`: Checks quest progress.
-* `Echo`: Echoes a message in chat.
-* `Jump`: Jumps to a specified location.
-* `Ext`: Handles extension*related actions.
+* `Equip <monster>`: Equips specified items for a monster. Example, `#equip Banderling` will equip items to fight a Banderling.
 * `Craft`: Crafts items using specified materials.
-* `Where`: Displays the character's current location.
 * `Watchlist`: Adds a character to the death watchlist.
 * `Critlist`: Displays the critical hit list.
 * `Rareon`: Enables rare tracking.
@@ -116,6 +114,7 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 
 ### Action Fellowship Commands
 
+* `Fellow`: Creates a Fellowship using the _name_ in configuration settings and invites your other accounts.
 * `Leader`: Sets the fellowship leader.
 * `Recruit`: Recruits your other characters into the fellowship if one of them already is in it.
 * `Invite`: Invites a character to the fellowship.
@@ -137,7 +136,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 * `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
 * `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection. Use `#navto bluelady` to get to the cactus and then run this command to start the quest.
 * `Shreth`: Handles the Shreth quest, including NPC interactions.
-* `Rage`: Gets you to the dungeon and grabs the killtasks.
+* `Rage`: Gets you to the dungeon and grabs the killtasks after you have the gem.
 * `Neftet Killtasks`: Grabs Neftet kill tasks.
 * `Frozen Valley Killtasks`: Grabs Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
 * `Hoshino Killtasks`: Grabs Hoshino kill tasks, including NPC interactions.
@@ -156,6 +155,7 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Varetha`: Navigates to Varetha.
 * `Golem`: Navigates to the Golem killing area via /fachub.
 * `RareVendor`: Navigates to the rare vendor.
+* `Delegate`: Navigates to the Delegate that is part of the Rage quest.
 * `Millicent`: Navigates to Millicent.
 * `Shreth`: Navigates to the Shreth dungeon.
 * `Title`: Navigates to title*related areas.
