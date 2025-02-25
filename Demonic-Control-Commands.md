@@ -20,214 +20,214 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#sort <1-9>` this will sort whichever pack you say by number. The packs are numbered top to bottom, from 1 to 9.
 * `#bite <1-9` this will sort that particular pack, by number, of its critical strike chance (property 147).
 
-## Action Commands
+### Action Commands
 
-- **All On**: Enables all features (buffing, navigation, looting, combat).
-- **All Off**: Disables all features (buffing, navigation, looting, combat).
-- **Follow**: Follows a specified leader.
-- **Stay**: Stops following and stays in place.
-- **Nav Only**: Enables navigation only, disables other features.
-- **Forcebuff**: Forces buffing to occur.
-- **Combat On**: Enables combat.
-- **Combat Off**: Disables combat.
-- **Nav Off**: Disables navigation.
-- **Nav On**: Enables navigation.
-- **Rares Only**: Loots only rare corpses.
-- **Loot All**: Loots all corpses.
-- **Buff On**: Enables buffing.
-- **Buff Off**: Disables buffing.
-- **Portal**: Interacts with portals.
-- **NPC**: Interacts with NPCs.
-- **Vendor**: Interacts with vendors.
-- **Medkits**: Manages healing kits, including purchasing if needed.
-- **Aged**: Discards aged legendary items.
-- **AFK**: Sets the character to AFK mode.
-- **Select**: Selects an object.
-- **Recomp**: Recomputes navigation paths.
-- **Face [Direction]**: Faces the character in a specified direction (e.g., East, North).
-- **Disband**: Disbands the fellowship if the character is the leader.
-- **UCV**: Uses the vendor command.
-- **Tap Jump**: Performs a tap jump.
-- **ReadContracts**: Reads contracts in the inventory.
-- **Fellow**: Manages fellowship creation and invitations.
-- **Drop**: Drops a specified item.
-- **Critcheck**: Checks the critical hit chance of the selected target.
-- **Unlock**: Attempts to unlock doors.
-- **SummonPrimary**: Summons a primary portal.
-- **SummonSecondary**: Summons a secondary portal.
-- **FindLeader**: Finds and follows the fellowship leader.
-- **LumCheck**: Checks the character's luminance auras.
-- **MoneyCount**: Displays the amount of MMDs (Trade Notes) in the inventory.
-- **Range**: Displays the distance to the selected target.
-- **Armor**: Manages armor-related actions.
-- **Millicent**: Handles Millicent-related quests.
-- **BuyRage**: Purchases rage-related items.
-- **ParagonBuy**: Buys paragon-related items.
-- **ParagonApply**: Applies paragon-related items.
-- **VendorExchange**: Exchanges items with a vendor.
-- **Junk**: Manages junk items.
-- **Food**: Manages food items.
-- **Pong**: Handles pong-related navigation.
-- **FindGroup**: Finds a group for questing.
-- **SkillCheck**: Checks the character's skills.
-- **Sort**: Sorts inventory items.
-- **Bite**: Handles bite-related actions.
-- **Mule**: Manages mule-related actions.
-- **SpellCheck**: Checks known spells.
-- **Reveal**: Reveals hidden objects.
-- **Coords**: Displays the character's current coordinates.
-- **Refill**: Refills summons.
-- **Equip**: Equips specified items.
-- **Mode**: Sets the character's mode (e.g., combat, peace).
-- **QuestCheck**: Checks quest progress.
-- **Echo**: Echoes a message in chat.
-- **Navto**: Navigates to a specified location.
-- **Optset**: Sets VTank options.
-- **Action**: Performs a specified action.
-- **Jump**: Jumps to a specified location.
-- **Ext**: Handles extension-related actions.
-- **Craft**: Crafts items using specified materials.
-- **Where**: Displays the character's current location.
-- **Goto**: Navigates to specified coordinates.
-- **Cometome**: Asks another character to come to the current location.
-- **Chase**: Chases a specified target.
-- **Gamble**: Manages gambling-related actions.
-- **DD**: Drops an item from the inventory.
-- **Watchlist**: Adds a character to the death watchlist.
-- **Leader**: Sets the fellowship leader.
-- **Recruit**: Recruits a character to the fellowship.
-- **Invite**: Invites a character to the fellowship.
-- **Critlist**: Displays the critical hit list.
-- **Rareon**: Enables rare tracking.
-- **Rareoff**: Disables rare tracking.
-- **Patrol**: Sets the character to patrol mode.
-- **Demonset**: Sets demon-related options.
-- **DPS**: Sets the character to DPS mode.
-- **AP**: Autopacks items.
-- **ID**: Clears bugged states.
-- **Reset**: Resets the navigation state.
+- `All On`: Enables all features (buffing, navigation, looting, combat).
+- `All Off`: Disables all features (buffing, navigation, looting, combat).
+- `Follow`: Follows a specified leader.
+- `Stay`: Stops following and stays in place.
+- `Nav Only`: Enables navigation only, disables other features.
+- `Forcebuff`: Forces buffing to occur.
+- `Combat On`: Enables combat.
+- `Combat Off`: Disables combat.
+- `Nav Off`: Disables navigation.
+- `Nav On`: Enables navigation.
+- `Rares Only`: Loots only rare corpses.
+- `Loot All`: Loots all corpses.
+- `Buff On`: Enables buffing.
+- `Buff Off`: Disables buffing.
+- `Portal`: Interacts with portals.
+- `NPC`: Interacts with NPCs.
+- `Vendor`: Interacts with vendors.
+- `Medkits`: Manages healing kits, including purchasing if needed.
+- `Aged`: Discards aged legendary items.
+- `AFK`: Sets the character to AFK mode.
+- `Select`: Selects an object.
+- `Recomp`: Recomputes navigation paths.
+- `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
+- `Disband`: Disbands the fellowship if the character is the leader.
+- `UCV`: Uses the vendor command.
+- `Tap Jump`: Performs a tap jump.
+- `ReadContracts`: Reads contracts in the inventory.
+- `Fellow`: Manages fellowship creation and invitations.
+- `Drop`: Drops a specified item.
+- `Critcheck`: Checks the critical hit chance of the selected target.
+- `Unlock`: Attempts to unlock doors.
+- `SummonPrimary`: Summons a primary portal.
+- `SummonSecondary`: Summons a secondary portal.
+- `FindLeader`: Finds and follows the fellowship leader.
+- `LumCheck`: Checks the character's luminance auras.
+- `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
+- `Range`: Displays the distance to the selected target.
+- `Armor`: Manages armor-related actions.
+- `Millicent`: Handles Millicent-related quests.
+- `BuyRage`: Purchases rage-related items.
+- `ParagonBuy`: Buys paragon-related items.
+- `ParagonApply`: Applies paragon-related items.
+- `VendorExchange`: Exchanges items with a vendor.
+- `Junk`: Manages junk items.
+- `Food`: Manages food items.
+- `Pong`: Handles pong-related navigation.
+- `FindGroup`: Finds a group for questing.
+- `SkillCheck`: Checks the character's skills.
+- `Sort`: Sorts inventory items.
+- `Bite`: Handles bite-related actions.
+- `Mule`: Manages mule-related actions.
+- `SpellCheck`: Checks known spells.
+- `Reveal`: Reveals hidden objects.
+- `Coords`: Displays the character's current coordinates.
+- `Refill`: Refills summons.
+- `Equip`: Equips specified items.
+- `Mode`: Sets the character's mode (e.g., combat, peace).
+- `QuestCheck`: Checks quest progress.
+- `Echo`: Echoes a message in chat.
+- `Navto`: Navigates to a specified location.
+- `Optset`: Sets VTank options.
+- `Action`: Performs a specified action.
+- `Jump`: Jumps to a specified location.
+- `Ext`: Handles extension-related actions.
+- `Craft`: Crafts items using specified materials.
+- `Where`: Displays the character's current location.
+- `Goto`: Navigates to specified coordinates.
+- `Cometome`: Asks another character to come to the current location.
+- `Chase`: Chases a specified target.
+- `Gamble`: Manages gambling-related actions.
+- `DD`: Drops an item from the inventory.
+- `Watchlist`: Adds a character to the death watchlist.
+- `Leader`: Sets the fellowship leader.
+- `Recruit`: Recruits a character to the fellowship.
+- `Invite`: Invites a character to the fellowship.
+- `Critlist`: Displays the critical hit list.
+- `Rareon`: Enables rare tracking.
+- `Rareoff`: Disables rare tracking.
+- `Patrol`: Sets the character to patrol mode.
+- `Demonset`: Sets demon-related options.
+- `DPS`: Sets the character to DPS mode.
+- `AP`: Autopacks items.
+- `ID`: Clears bugged states.
+- `Reset`: Resets the navigation state.
 
-## Quest Commands
+### Quest Commands
 
-- **Doll**: Automates the "Doll" quest.
-- **Golem**: Handles the Golem-related quests, including heart collection and turn-in.
-- **Mukkir**: Manages the Mukkir Slayer quest, including spear collection and boss fights.
-- **Bluelady**: Automates the Blue Lady quest, including cactus interactions and water collection.
-- **Shreth**: Handles the Shreth quest, including NPC interactions.
-- **Rage**: Manages the Rage quest, including crystal minion and lord kills.
-- **Neftet Killtasks**: Automates Neftet kill tasks, including NPC interactions.
-- **Frozen Valley Killtasks**: Handles Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
-- **Hoshino Killtasks**: Manages Hoshino kill tasks, including NPC interactions.
-- **Tou-Tou Killtasks**: Automates Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
-- **Graveyard Killtasks**: Handles Graveyard kill tasks, including Wight and Spirit hunts.
-- **Rynthid Killtasks**: Manages Rynthid kill tasks, including NPC interactions.
-- **Teth**: Automates Teth-related quests, including Wasp and Skeleton hunts.
+- `Doll`: Automates the "Doll" quest.
+- `Golem`: Handles the Golem-related quests, including heart collection and turn-in.
+- `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
+- `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection.
+- `Shreth`: Handles the Shreth quest, including NPC interactions.
+- `Rage`: Manages the Rage quest, including crystal minion and lord kills.
+- `Neftet Killtasks`: Automates Neftet kill tasks, including NPC interactions.
+- `Frozen Valley Killtasks`: Handles Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
+- `Hoshino Killtasks`: Manages Hoshino kill tasks, including NPC interactions.
+- `Tou-Tou Killtasks`: Automates Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
+- `Graveyard Killtasks`: Handles Graveyard kill tasks, including Wight and Spirit hunts.
+- `Rynthid Killtasks`: Manages Rynthid kill tasks, including NPC interactions.
+- `Teth`: Automates Teth-related quests, including Wasp and Skeleton hunts.
 
 ## Navigation Keywords
 ### General Navigation
 
-- **Varetha**: Navigates to Varetha.
-- **Golem**: Navigates to Golem-related areas.
-- **RareVendor**: Navigates to the rare vendor.
-- **Millicent**: Navigates to Millicent.
-- **Shreth**: Navigates to Shreth-related areas.
-- **Title**: Navigates to title-related areas.
-- **Lum**: Navigates to luminance-related areas.
-- **Daiymo**: Navigates to Daiymo-related areas.
-- **BlueLady**: Navigates to Blue Lady-related areas.
-- **Grievvers**: Navigates to Grievver-related areas.
-- **Dogs**: Navigates to dog-related areas.
-- **Stipend**: Navigates to stipend-related areas.
-- **Buttersworth**: Navigates to Buttersworth.
-- **Tailoring Kits**: Navigates to tailoring kit vendors.
-- **Grocer**: Navigates to grocers.
-- **Alchemist**: Navigates to alchemists.
-- **Beachfort**: Navigates to Beachfort.
-- **Kendrick**: Navigates to Kendrick.
-- **Jeweler**: Navigates to jewelers.
-- **Barber**: Navigates to barbers.
-- **Peppermint**: Navigates to Peppermint-related areas.
-- **Currency Exchanger**: Navigates to currency exchangers.
-- **Vissidal**: Navigates to Vissidal.
-- **Wai Jhou**: Navigates to Wai Jhou.
-- **Candeth Keep**: Navigates to Candeth Keep.
-- **Master Mage**: Navigates to master mages.
-- **Ayan Baqur**: Navigates to Ayan Baqur.
-- **Singularity Caul**: Navigates to the Singularity Caul.
-- **Vslayer Staging Area**: Navigates to the Vslayer Staging Area.
-- **Rynthid Encampment**: Navigates to the Rynthid Encampment.
-- **Lifestone Recall**: Navigates to the lifestone recall point.
-- **Lifestone Sending**: Navigates to the lifestone sending point.
-- **Primary**: Navigates to the primary portal.
-- **Secondary**: Navigates to the secondary portal.
-- **Sanctuary**: Navigates to the sanctuary.
-- **Aphus Lassel**: Navigates to Aphus Lassel.
-- **Aerlinthe**: Navigates to Aerlinthe.
-- **Mount Lethe**: Navigates to Mount Lethe.
-- **Glenden Wood**: Navigates to Glenden Wood.
-- **Bur**: Navigates to Bur.
-- **Colosseum**: Navigates to the Colosseum.
-- **Graveyard**: Navigates to the graveyard.
-- **Paradox**: Navigates to Paradox-related areas.
-- **Gear Knight**: Navigates to Gear Knight-related areas.
-- **Facility Hub**: Navigates to the Facility Hub.
-- **Viridian Rise**: Navigates to Viridian Rise.
-- **Viridian Tree**: Navigates to the Viridian Tree.
-- **Society**: Navigates to society-related areas.
-- **WAL**: Navigates to WAL.
-- **Marketplace**: Navigates to the marketplace.
-- **House**: Navigates to the character's house.
-- **Hometown**: Navigates to the character's hometown.
-- **Mansion**: Navigates to the mansion.
-- **Holding**: Navigates to Aerbax's Holding.
-- **Vod**: Navigates to Vod.
-- **Ivory Crafter**: Navigates to ivory crafters.
-- **Collector**: Navigates to collectors.
-- **Stone Collector**: Navigates to stone collectors.
-- **Leather Crafter**: Navigates to leather crafters.
-- **Northwatch Castle**: Navigates to Northwatch Castle.
-- **Trophy Smith**: Navigates to trophy smiths.
-- **Curator**: Navigates to curators.
+- `Varetha`: Navigates to Varetha.
+- `Golem`: Navigates to Golem-related areas.
+- `RareVendor`: Navigates to the rare vendor.
+- `Millicent`: Navigates to Millicent.
+- `Shreth`: Navigates to Shreth-related areas.
+- `Title`: Navigates to title-related areas.
+- `Lum`: Navigates to luminance-related areas.
+- `Daiymo`: Navigates to Daiymo-related areas.
+- `BlueLady`: Navigates to Blue Lady-related areas.
+- `Grievvers`: Navigates to Grievver-related areas.
+- `Dogs`: Navigates to dog-related areas.
+- `Stipend`: Navigates to stipend-related areas.
+- `Buttersworth`: Navigates to Buttersworth.
+- `Tailoring Kits`: Navigates to tailoring kit vendors.
+- `Grocer`: Navigates to grocers.
+- `Alchemist`: Navigates to alchemists.
+- `Beachfort`: Navigates to Beachfort.
+- `Kendrick`: Navigates to Kendrick.
+- `Jeweler`: Navigates to jewelers.
+- `Barber`: Navigates to barbers.
+- `Peppermint`: Navigates to Peppermint-related areas.
+- `Currency Exchanger`: Navigates to currency exchangers.
+- `Vissidal`: Navigates to Vissidal.
+- `Wai Jhou`: Navigates to Wai Jhou.
+- `Candeth Keep`: Navigates to Candeth Keep.
+- `Master Mage`: Navigates to master mages.
+- `Ayan Baqur`: Navigates to Ayan Baqur.
+- `Singularity Caul`: Navigates to the Singularity Caul.
+- `Vslayer Staging Area`: Navigates to the Vslayer Staging Area.
+- `Rynthid Encampment`: Navigates to the Rynthid Encampment.
+- `Lifestone Recall`: Navigates to the lifestone recall point.
+- `Lifestone Sending`: Navigates to the lifestone sending point.
+- `Primary`: Navigates to the primary portal.
+- `Secondary`: Navigates to the secondary portal.
+- `Sanctuary`: Navigates to the sanctuary.
+- `Aphus Lassel`: Navigates to Aphus Lassel.
+- `Aerlinthe`: Navigates to Aerlinthe.
+- `Mount Lethe`: Navigates to Mount Lethe.
+- `Glenden Wood`: Navigates to Glenden Wood.
+- `Bur`: Navigates to Bur.
+- `Colosseum`: Navigates to the Colosseum.
+- `Graveyard`: Navigates to the graveyard.
+- `Paradox`: Navigates to Paradox-related areas.
+- `Gear Knight`: Navigates to Gear Knight-related areas.
+- `Facility Hub`: Navigates to the Facility Hub.
+- `Viridian Rise`: Navigates to Viridian Rise.
+- `Viridian Tree`: Navigates to the Viridian Tree.
+- `Society`: Navigates to society-related areas.
+- `WAL`: Navigates to WAL.
+- `Marketplace`: Navigates to the marketplace.
+- `House`: Navigates to the character's house.
+- `Hometown`: Navigates to the character's hometown.
+- `Mansion`: Navigates to the mansion.
+- `Holding`: Navigates to Aerbax's Holding.
+- `Vod`: Navigates to Vod.
+- `Ivory Crafter`: Navigates to ivory crafters.
+- `Collector`: Navigates to collectors.
+- `Stone Collector`: Navigates to stone collectors.
+- `Leather Crafter`: Navigates to leather crafters.
+- `Northwatch Castle`: Navigates to Northwatch Castle.
+- `Trophy Smith`: Navigates to trophy smiths.
+- `Curator`: Navigates to curators.
 
 ### Sub Navigation
 
-- **Asheron's Castle**: Navigates to Asheron's Castle.
-- **Candeth Keep Subway**: Navigates to the Candeth Keep Subway.
-- **Withered Beach**: Navigates to Withered Beach.
-- **Aerlinthe Island Portal**: Navigates to the Aerlinthe Island Portal.
-- **Stonehold Portal**: Navigates to the Stonehold Portal.
-- **Abayar's Laboratory**: Navigates to Abayar's Laboratory.
-- **Humming Crystal Portal**: Navigates to the Humming Crystal Portal.
-- **Wilderness Citadel**: Navigates to the Wilderness Citadel.
-- **Ridge Citadel**: Navigates to the Ridge Citadel.
-- **Mountain Citadel**: Navigates to the Mountain Citadel.
-- **Desert Citadel**: Navigates to the Desert Citadel.
-- **Jungle Shadows**: Navigates to Jungle Shadows.
-- **Malignant Tabernacle**: Navigates to the Malignant Tabernacle.
-- **Venemous Nidus**: Navigates to the Venemous Nidus.
-- **Convergent Median**: Navigates to the Convergent Median.
-- **Portal to Tou-Tou**: Navigates to the Portal to Tou-Tou.
-- **Royal Tent**: Navigates to the Royal Tent.
-- **Frozen Valley**: Navigates to the Frozen Valley.
-- **Viridian Rise Access**: Navigates to Viridian Rise Access.
-- **Crystalline Crag**: Navigates to the Crystalline Crag.
-- **Empyrean Facility**: Navigates to the Empyrean Facility.
-- **Bandit Castle**: Navigates to the Bandit Castle.
-- **Hall of Metos**: Navigates to the Hall of Metos.
-- **Nexus Portal**: Navigates to the Nexus Portal.
-- **Black Spawn Dens**: Navigates to the Black Spawn Dens.
-- **Path of the Blind**: Navigates to the Path of the Blind.
-- **Egg Orchard**: Navigates to the Egg Orchard.
-- **Augmentation Realm**: Navigates to the Augmentation Realm.
-- **Insatiable Vault**: Navigates to the Insatiable Vault.
-- **Underground City**: Navigates to the Underground City.
-- **Mines of Despair**: Navigates to the Mines of Despair.
-- **Singularity Bore**: Navigates to the Singularity Bore.
-- **Black Death Catacombs**: Navigates to the Black Death Catacombs.
-- **Hidden Cavern**: Navigates to the Hidden Cavern.
-- **Creepy Canyon**: Navigates to the Creepy Canyon.
-- **Feeding Tubes**: Navigates to the Feeding Tubes.
-- **Dark Design**: Navigates to the Dark Design.
-- **Subway Surface**: Navigates to the Subway Surface.
-- **Thrungus Hole**: Navigates to the Thrungus Hole.
-- **Crater Village**: Navigates to the Crater Village.
+- `Asheron's Castle`: Navigates to Asheron's Castle.
+- `Candeth Keep Subway`: Navigates to the Candeth Keep Subway.
+- `Withered Beach`: Navigates to Withered Beach.
+- `Aerlinthe Island Portal`: Navigates to the Aerlinthe Island Portal.
+- `Stonehold Portal`: Navigates to the Stonehold Portal.
+- `Abayar's Laboratory`: Navigates to Abayar's Laboratory.
+- `Humming Crystal Portal`: Navigates to the Humming Crystal Portal.
+- `Wilderness Citadel`: Navigates to the Wilderness Citadel.
+- `Ridge Citadel`: Navigates to the Ridge Citadel.
+- `Mountain Citadel`: Navigates to the Mountain Citadel.
+- `Desert Citadel`: Navigates to the Desert Citadel.
+- `Jungle Shadows`: Navigates to Jungle Shadows.
+- `Malignant Tabernacle`: Navigates to the Malignant Tabernacle.
+- `Venemous Nidus`: Navigates to the Venemous Nidus.
+- `Convergent Median`: Navigates to the Convergent Median.
+- `Portal to Tou-Tou`: Navigates to the Portal to Tou-Tou.
+- `Royal Tent`: Navigates to the Royal Tent.
+- `Frozen Valley`: Navigates to the Frozen Valley.
+- `Viridian Rise Access`: Navigates to Viridian Rise Access.
+- `Crystalline Crag`: Navigates to the Crystalline Crag.
+- `Empyrean Facility`: Navigates to the Empyrean Facility.
+- `Bandit Castle`: Navigates to the Bandit Castle.
+- `Hall of Metos`: Navigates to the Hall of Metos.
+- `Nexus Portal`: Navigates to the Nexus Portal.
+- `Black Spawn Dens`: Navigates to the Black Spawn Dens.
+- `Path of the Blind`: Navigates to the Path of the Blind.
+- `Egg Orchard`: Navigates to the Egg Orchard.
+- `Augmentation Realm`: Navigates to the Augmentation Realm.
+- `Insatiable Vault`: Navigates to the Insatiable Vault.
+- `Underground City`: Navigates to the Underground City.
+- `Mines of Despair`: Navigates to the Mines of Despair.
+- `Singularity Bore`: Navigates to the Singularity Bore.
+- `Black Death Catacombs`: Navigates to the Black Death Catacombs.
+- `Hidden Cavern`: Navigates to the Hidden Cavern.
+- `Creepy Canyon`: Navigates to the Creepy Canyon.
+- `Feeding Tubes`: Navigates to the Feeding Tubes.
+- `Dark Design`: Navigates to the Dark Design.
+- `Subway Surface`: Navigates to the Subway Surface.
+- `Thrungus Hole`: Navigates to the Thrungus Hole.
+- `Crater Village`: Navigates to the Crater Village.
