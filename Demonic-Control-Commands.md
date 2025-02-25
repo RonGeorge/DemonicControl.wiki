@@ -57,14 +57,14 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `SummonPrimary`: Summons a primary portal.
 - `SummonSecondary`: Summons a secondary portal.
 - `FindLeader`: Finds and follows the fellowship leader.
-- `LumCheck`: Checks the character's luminance auras.
+- `LumCheck`: Tells the Aura of the Worlds, Aura of Valor, Aura of Purity and Aura of Destruction of the character.
 - `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
 - `Range`: Displays the distance to the selected target.
-- `Armor`: Manages armor-related actions.
-- `Millicent`: Handles Millicent-related quests.
-- `BuyRage`: Purchases rage-related items.
-- `ParagonBuy`: Buys paragon-related items.
-- `ParagonApply`: Applies paragon-related items.
+- `Armor`: This will spit out a complete list of Resistances and Armor Resistances of the selected creature. If you have not ID'd the critter it will be all 0s.
+- `Millicent`: You should use `#navto millicent` first and then when in front of her, use this to begin trading items to her pet.
+- `BuyRage`: This will run you to the fortress vendor to Buy Rage potions for the Rage Quest.
+- `ParagonBuy`: This puts all 50 Paragon gems in your BUY window, but does not purchase them.
+- `ParagonApply`: Apply the first gem to your weapon, then select it and run this command. It begins the arduous task of applying all 49 gems to it.
 - `VendorExchange`: Exchanges items with a vendor.
 - `Junk`: Manages junk items.
 - `Food`: Manages food items.
