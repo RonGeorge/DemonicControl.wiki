@@ -113,19 +113,19 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 ### Quest Commands
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
-- `Bear`: Automates the "Bear" quest.
-- `Doll`: Automates the "Doll" quest.
-- `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts.
+- `Bear`: Automates the "Bear" quest that starts in Holtburg.
+- `Doll`: Automates the "Doll" quest, which starts next to Bear.
+- `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts. Use `#navto golem` to run through the fachub to the area to kill the golems.
 - `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
-- `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection.
+- `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection. Use `#navto bluelady` to get to the cactus and then run this command to start the quest.
 - `Shreth`: Handles the Shreth quest, including NPC interactions.
-- `Rage`: Manages the Rage quest, including crystal minion and lord kills.
-- `Neftet Killtasks`: Automates Neftet kill tasks, including NPC interactions.
-- `Frozen Valley Killtasks`: Handles Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
-- `Hoshino Killtasks`: Manages Hoshino kill tasks, including NPC interactions.
-- `Tou-Tou Killtasks`: Automates Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
-- `Graveyard Killtasks`: Handles Graveyard kill tasks, including Wight and Spirit hunts.
-- `Rynthid Killtasks`: Manages Rynthid kill tasks, including NPC interactions.
+- `Rage`: Gets you to the dungeon and grabs the killtasks.
+- `Neftet Killtasks`: Grabs Neftet kill tasks.
+- `Frozen Valley Killtasks`: Grabs Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
+- `Hoshino Killtasks`: Grabs Hoshino kill tasks, including NPC interactions.
+- `Tou-Tou Killtasks`: Grabs Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
+- `Graveyard Killtasks`: Grabs Graveyard kill tasks, including Wight and Spirit hunts.
+- `Rynthid Killtasks`: Grabs Rynthid kill tasks, including NPC interactions.
 - `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
 
 ## Navigation Keywords
