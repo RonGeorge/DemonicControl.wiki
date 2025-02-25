@@ -1,8 +1,8 @@
-# Demonic Control Wiki
+# Demonic Control Commands
 
-## Commands
+All commands are prefixed with `#` and are case insensitive.
 
-### Configuration Settings
+## Demonic Configuration Settings
 
 `#demonset <setting> <keyword>` * this is how you change settings that will be persistent across your characters.
 
@@ -14,16 +14,38 @@
 
 ## Special One Word Commands
 
-All these commands begin with `#`
+All these commands begin with `#`. These commands could be used for testing and they might be moved to action at a later date.
 
-* `spellcheck` * This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
-
+* `skillcheck`: This checks all of your character's augmentations xp and luminance against the totals you should have at the end of all augments.
+* `spellcheck`: This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
 * `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw).
 * `DPS`: Calculates the DPS of the selected melee weapon.
 * `FindGroup`: Finds a group to join by scanning all characters around you if you are not in one already.
 * `id`: This begins ID'ing every object in your inventory and clears bugged items.
 * `Gamble`: This will run you to the Gambling hut on Dino island and begin feeding it low stakes tokens.
 * `DD`: Will tell everyone to drop the _selected item_ from your inventory.
+* `Reveal`: Reveals all hidden Aetheria in your inventory.
+
+### Muling and Sorting
+
+#### Muling makes use of the mudsort plugin. You put the mule character in between the other two characters. The mule character should not be running DemonicControl. The characters on either side run commands and they will both hand the appropriate items to the mule. After issuing the command, the characters muling items will ask for a confirmation, just say `yes` or `no`
+
+NOTE: Muling only uses the main character's inventory and the top 3 backpacks.
+
+* `#mule packer`: This moves all items from your main inventory to the top 3 backpacks.
+* `#mule celdon`: This automatically moves all armor named Celdon to the closest player.
+* `#mule keys`: Moves all the Primal keys to the closest player.
+* `#mule armor`: Moves all armor to the closest player.
+* `#mule bows`: Moves all missile weapons to the closest player.
+* `#mule smith`: Moves all melee weapons to the closest player.
+* `#mule clothes`: Moves all clothes to the closest player.
+* `#mule jewelry`: Moves all jewelry to the closest player.
+* `#mule wands`: Moves all wands to the closest player.
+
+#### Sorting uses the mudsort plugin to sort individual packs numbered from 0 as your main, to 1 at the top down to 9 at the bottom
+
+* `#sort <pack>`: This will sort the packs from 0 to 9. Example, `#sort 1` would sort your top backpack.
+* `#bite <pack>` this will sort that particular pack, by number, of its critical strike chance (property 147). Example, `#bite 1` would sort your top backpack by property 147.
 
 ## Action Commands
 
@@ -50,16 +72,14 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `Select`: Selects an object.
 * `Recomp`: Goes to Haven and recomps at Jeeves.
 * `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
-* `Disband`: Disbands the fellowship if the character is the leader.
 * `UCV`: Use the closest vendor.
 * `Tap Jump`: Performs a tap jump.
 * `ReadContracts`: Reads contracts in the inventory.
-* `Fellow`: Manages fellowship creation and invitations.
+* `Fellow`: Creates a Fellowship using the _name_ in configuration settings and invites your other accounts.
 * `Drop`: Drops the _targeted_item from your inventory.
 * `Critcheck`: Checks the critical hit chance of the selected target. Property 147.
 * `Unlock`: Attempts to unlock the closest door by trying it and debuffing it if needed.
 * `sum<#><a|b>`: Summons a portal based on your character list. Without looking at the _charlist_ you can just experiment with this command to see who summons it. These commands are on the _Portals_ tab of Chaos. Examples, `#action sum1a` Summons the primary portal of your 1st character in the list, `#action sum2b` Summons the secondary portal of your 2nd character in the list.
-* `FindLeader`: Looks in the vicinity for the established _PatrolLeader_.
 * `LumCheck`: Tells the Aura of the Worlds, Aura of Valor, Aura of Purity and Aura of Destruction of the character.
 * `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
 * `Range`: Displays the distance to the selected target.
@@ -70,40 +90,41 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `ParagonApply`: Apply the first gem to your weapon, then select it and run this command. It begins the arduous task of applying all 49 gems to it.
 * `VendorExchange`: Exchanges items with a vendor.
 * `Junk`: DANGER! This will throw items away from your inventory, including all keys except T11 keys. This will also throw away those random items you get from Quests.
-* `Food`: Manages food items.
-* `Pong`: Handles pong*related navigation.
-* `FindGroup`: Finds a group for questing.
-* `SkillCheck`: Checks the character's skills.
-* `Sort`: Sorts inventory items.
-* `Bite`: Handles bite*related actions.
-* `Mule`: Manages mule*related actions.
-* `SpellCheck`: Checks known spells.
-* `Reveal`: Reveals hidden objects.
+* `Food`: This checks to see what 10k consumables are missing.
 * `Coords`: Displays the character's current coordinates.
 * `Refill`: Refills summons.
 * `Equip`: Equips specified items.
 * `Mode`: Sets the character's mode (e.g., combat, peace).
 * `QuestCheck`: Checks quest progress.
 * `Echo`: Echoes a message in chat.
-* `Navto`: Navigates to a specified location.
-* `Optset`: Sets VTank options.
-* `Action`: Performs a specified action.
 * `Jump`: Jumps to a specified location.
 * `Ext`: Handles extension*related actions.
 * `Craft`: Crafts items using specified materials.
 * `Where`: Displays the character's current location.
-* `Goto`: Navigates to specified coordinates.
-* `Cometome`: Asks another character to come to the current location.
-* `Chase`: Chases a specified target.
 * `Watchlist`: Adds a character to the death watchlist.
-* `Leader`: Sets the fellowship leader.
-* `Recruit`: Recruits a character to the fellowship.
-* `Invite`: Invites a character to the fellowship.
 * `Critlist`: Displays the critical hit list.
 * `Rareon`: Enables rare tracking.
 * `Rareoff`: Disables rare tracking.
 * `Patrol`: Sets the character to patrol mode.
 * `Reset`: Resets the navigation state.
+
+### Action Navigation Commands
+
+* `Goto`: Navigates to specified coordinates.
+* `Cometome`: Asks another character to come to the current location.
+* `Chase`: Chases a specified target.
+
+### Action Fellowship Commands
+
+* `Leader`: Sets the fellowship leader.
+* `Recruit`: Recruits your other characters into the fellowship if one of them already is in it.
+* `Invite`: Invites a character to the fellowship.
+* `FindLeader`: Looks in the vicinity for the established _PatrolLeader_.
+* `Disband`: Disbands the fellowship if the character is the leader.
+
+## Vtank Option Commands
+
+* `Optset`: Sets VTank options. This uses the same keywords as used in vtank, [as listed here](http://www.virindi.net/wiki/index.php/Virindi_Tank_Advanced_Options). Examples, `#optset summonpets false` and `#optset enablecombat false`.
 
 ## Quest Commands
 
@@ -120,7 +141,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 * `Neftet Killtasks`: Grabs Neftet kill tasks.
 * `Frozen Valley Killtasks`: Grabs Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
 * `Hoshino Killtasks`: Grabs Hoshino kill tasks, including NPC interactions.
-* `Tou*Tou Killtasks`: Grabs Tou*Tou kill tasks, including Grievver and Shadow Lord hunts.
+* `Tou-Tou Killtasks`: Grabs Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
 * `Graveyard Killtasks`: Grabs Graveyard kill tasks, including Wight and Spirit hunts.
 * `Rynthid Killtasks`: Grabs Rynthid kill tasks, including NPC interactions.
 * `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
@@ -241,10 +262,12 @@ These keywords are used for subway navigation and used with `#navto`. Example, `
 
 ## Special Commands
 
-* `#demonset watchlist` * this lists the current watchlist
-* `#demonset watchlist clear` this will remove all names from the watchlist
-* `#demonset watchlist Name` this adds the Name to the watchlist.
-* `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
+The watchlist is used for your players to watch for deaths and recall if it sees any.
+
+* `#demonset watchlist`: This lists the current watchlist
+* `#demonset watchlist clear`: This will remove all names from the watchlist
+* `#demonset watchlist Name`: This adds the Name to the watchlist.
+* `#demonset watchlist target`: This will add whoever you have targeted into the watchlist.
 
 ### Modes
 
@@ -253,8 +276,3 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named `charactername`, which is the default.
 * `#mode dino` puts your characters in dino mode, which enables recalling on death by any member of your team.
 * `#mode dragon` puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
-
-### Sorting
-
-* `#sort <1-9>` this will sort whichever pack you say by number. The packs are numbered top to bottom, from 1 to 9.
-* `#bite <1-9>` this will sort that particular pack, by number, of its critical strike chance (property 147).
