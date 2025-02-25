@@ -157,11 +157,11 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Vissidal`: Navigates to Vissidal.
 * `Wai Jhou`: Navigates to Wai Jhou.
 * `Candeth Keep`: Navigates to Candeth Keep.
-* `Master Mage`: Navigates to master mages.
+* `Master Mage`: Navigates to Jeeves.
 * `Ayan Baqur`: Navigates to Ayan Baqur.
 * `Singularity Caul`: Navigates to the Singularity Caul.
 * `Vslayer Staging Area`: Navigates to the Vslayer Staging Area.
-* `Rynthid Encampment`: Navigates to the Rynthid Encampment.
+* `Rynthid Encampment`: Navigates to the Rynthid Encampment via the spell if you have it or subway if not.
 * `Lifestone Recall`: Navigates to the lifestone recall point.
 * `Lifestone Sending`: Navigates to the lifestone sending point.
 * `Primary`: Navigates to the primary portal.
@@ -174,13 +174,13 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Bur`: Navigates to Bur.
 * `Colosseum`: Navigates to the Colosseum.
 * `Graveyard`: Navigates to the graveyard.
-* `Paradox`: Navigates to Paradox*related areas.
-* `Gear Knight`: Navigates to Gear Knight*related areas.
+* `Paradox`: Navigates to the Paradox Tent, Olthoi North via the spell if you have it or the subway if not.
+* `Gear Knight`: Navigates to Gear Knight area.
 * `Facility Hub`: Navigates to the Facility Hub.
 * `Viridian Rise`: Navigates to Viridian Rise.
 * `Viridian Tree`: Navigates to the Viridian Tree.
-* `Society`: Navigates to society*related areas.
-* `WAL`: Navigates to WAL.
+* `Society`: Navigates to your society if you have the recall, also looks for a gem if you have them.
+* `WAL`: Navigates to WAL via dangerous portal device.
 * `Marketplace`: Navigates to the marketplace.
 * `House`: Navigates to the character's house.
 * `Hometown`: Navigates to the character's hometown.
