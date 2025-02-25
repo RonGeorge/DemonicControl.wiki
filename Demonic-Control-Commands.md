@@ -5,10 +5,6 @@ Demonic Control meta control script for Asheron's Call.
 
 ### Configuration Settings
 * `#demonset config` - this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that if you use `#demonset lootprofile NewProfile` it will change your loot profile to `NewProfile.utl`
-* `#demonset watchlist` - this lists the current watchlist
-* `#demonset watchlist clear` this will remove all names from the watchlist
-* `#demonset watchlist Name` this adds the Name to the watchlist.
-* `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
 
 ### Modes
 Modes are really just easy ways to change profiles for all of your characters at the same time. The format of profiles is <charactername>-<modename>. The character name must be exact, capitalization is important. If you want the meta to create the profiles for you, go into a mode and allow it a few minutes to create the default filled profile. Then you can go in and edit it.
@@ -18,7 +14,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 
 ### Sorting
 * `#sort <1-9>` this will sort whichever pack you say by number. The packs are numbered top to bottom, from 1 to 9.
-* `#bite <1-9` this will sort that particular pack, by number, of its critical strike chance (property 147).
+* `#bite <1-9>` this will sort that particular pack, by number, of its critical strike chance (property 147).
 
 ### Action Commands
 
@@ -106,6 +102,12 @@ Modes are really just easy ways to change profiles for all of your characters at
 - `AP`: Autopacks items.
 - `ID`: Clears bugged states.
 - `Reset`: Resets the navigation state.
+
+### Special Commands
+* `#demonset watchlist` - this lists the current watchlist
+* `#demonset watchlist clear` this will remove all names from the watchlist
+* `#demonset watchlist Name` this adds the Name to the watchlist.
+* `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
 
 ### Quest Commands
 
