@@ -4,7 +4,12 @@ Demonic Control meta control script for Asheron's Call.
 # Commands
 
 ### Configuration Settings
-* `#demonset config` - this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that if you use `#demonset lootprofile NewProfile` it will change your loot profile to `NewProfile.utl`
+`#demonset <setting> <keyword>` - this is how you change settings that will be persistent across your characters.
+* `#demonset config` - this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that you are using `Demonic11.utl`for your loot profile.
+* `#demonset fellowname <name>` - this is the command to set a custome name for your Fellowship when its created. This is `Demonic` by default.
+* `#demonset lootprofile <name>` - this is the command to set a custom name for your Loot Profile when its created. This is `Demonic11` by default.
+* `#demonset fastloot <name>` - this is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
+* `#demonset persistent <true/false>` - this is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
 
 ## Action Commands
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
