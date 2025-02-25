@@ -11,6 +11,16 @@ Demonic Control meta control script for Asheron's Call.
 * `#demonset fastloot <name>` - this is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
 * `#demonset persistent <true/false>` - this is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
 
+## Special One Word Commands
+All these commands begin with `#`
+- `spellcheck` - This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
+- `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw).
+- `DPS`: Calculates the DPS of the selected melee weapon.
+- `FindGroup`: Finds a group to join by scanning all characters around you if you are not in one already.
+- `id`: This begins ID'ing every object in your inventory and clears bugged items.
+- `Gamble`: This will run you to the Gambling hut on Dino island and begin feeding it low stakes tokens.
+- `DD`: Will tell everyone to drop the _selected item_ from your inventory.
+
 ## Action Commands
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
@@ -28,17 +38,16 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `Loot All`: Loots all corpses.
 - `Buff On`: Enables buffing.
 - `Buff Off`: Disables buffing.
-- `Portal`: Interacts with portals.
-- `NPC`: Interacts with NPCs.
+- `Portal`: Use closest portal.
+- `NPC`: Use closest NPC.
 - `Vendor`: Interacts with vendors.
-- `Medkits`: Manages healing kits, including purchasing if needed.
-- `Aged`: Discards aged legendary items.
+- `Medkits`: Manages healing kits, including purchasing at Asheron's Castle if needed.
 - `AFK`: Sets the character to AFK mode.
 - `Select`: Selects an object.
-- `Recomp`: Recomputes navigation paths.
+- `Recomp`: Goes to Haven and recomps at Jeeves.
 - `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
 - `Disband`: Disbands the fellowship if the character is the leader.
-- `UCV`: Uses the vendor command.
+- `UCV`: Use the closest vendor.
 - `Tap Jump`: Performs a tap jump.
 - `ReadContracts`: Reads contracts in the inventory.
 - `Fellow`: Manages fellowship creation and invitations.
@@ -83,8 +92,6 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `Goto`: Navigates to specified coordinates.
 - `Cometome`: Asks another character to come to the current location.
 - `Chase`: Chases a specified target.
-- `Gamble`: Manages gambling-related actions.
-- `DD`: Drops an item from the inventory.
 - `Watchlist`: Adds a character to the death watchlist.
 - `Leader`: Sets the fellowship leader.
 - `Recruit`: Recruits a character to the fellowship.
@@ -93,10 +100,6 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `Rareon`: Enables rare tracking.
 - `Rareoff`: Disables rare tracking.
 - `Patrol`: Sets the character to patrol mode.
-- `Demonset`: Sets demon-related options.
-- `DPS`: Sets the character to DPS mode.
-- `AP`: Autopacks items.
-- `ID`: Clears bugged states.
 - `Reset`: Resets the navigation state.
 
 ## Quest Commands
