@@ -266,7 +266,7 @@ The watchlist is used for your players to watch for deaths and recall if it sees
 
 * `#demonset watchlist`: This lists the current watchlist
 * `#demonset watchlist clear`: This will remove all names from the watchlist
-* `#demonset watchlist Name`: This adds the Name to the watchlist.
+* `#demonset watchlist <Name>`: This adds the Name to the watchlist.
 * `#demonset watchlist target`: This will add whoever you have targeted into the watchlist.
 
 ### Modes
@@ -274,5 +274,19 @@ The watchlist is used for your players to watch for deaths and recall if it sees
 Modes are really just easy ways to change profiles for all of your characters at the same time. The format of profiles is `charactername-modename`, example `Ron-Bow`. The character name must be exact, capitalization is important. If you want the meta to create the profiles for you, go into a mode and allow it a few minutes to create the default filled profile. Then you can go in and edit it.
 
 * `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named `charactername`, which is the default.
-* `#mode dino` puts your characters in dino mode, which enables recalling on death by any member of your team.
-* `#mode dragon` puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
+* `#mode off` Turns off active mode, leaves everything else.
+
+#### Current Modes
+
+* `#mode dino`: Puts your characters in dino mode, which enables recalling on death by any member of your team.
+* `#mode dragon`: Puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
+* `#mode rats`: for the rats dungeon.
+* `#mode rage`: for the Rage dungeon and quest.
+* `#mode hollow`: for the Hollow Virindi dungeon.
+* `#mode Monouga`: for Monougas.
+* `#mode Teth`: for Teth.
+* `#mode tb`: This is Teth Bow mode. If they are melee they will move to the `TethBow` profile.
+* `#mode Butter`: This is mode Butter for the Buttersworth dungeon.
+* `#mode bb`: This is mode ButterBow.
+* `#mode VR`: Meant for Viridian Rise.
+* `#mode Bow`: Switches everyone except for mages to their Bow profile.
