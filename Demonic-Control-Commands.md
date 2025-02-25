@@ -123,7 +123,9 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 
 ## Navigation Keywords
 ### General Navigation
+These keywords are used for general navigation and can be used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
+- `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
 - `Varetha`: Navigates to Varetha.
 - `Golem`: Navigates to Golem-related areas.
 - `RareVendor`: Navigates to the rare vendor.
@@ -185,9 +187,10 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 - `Leather Crafter`: Navigates to leather crafters.
 - `Northwatch Castle`: Navigates to Northwatch Castle.
 - `Trophy Smith`: Navigates to trophy smiths.
-- `Curator`: Navigates to curators.
+
 
 ### Subway Navigation
+These keywords are used for subway navigation and used with `#navto`. Example, `#navto Stonehold Portal`, `#navto Path of the Blind`
 
 - `Asheron's Castle`: Navigates to Asheron's Castle.
 - `Candeth Keep Subway`: Navigates to the Candeth Keep Subway.
