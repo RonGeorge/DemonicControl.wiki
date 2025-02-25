@@ -30,6 +30,7 @@ All these commands begin with `#`. These commands could be used for testing and 
 * `Echo`: Echoes a message in chat.
 * `Refill`: Refills summons.
 * `Where`: Displays the character's current location.
+* `Coords`: Displays the character's current coordinates.
 
 ### Muling and Sorting
 
@@ -76,11 +77,10 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `AFK`: Sets the character to AFK mode.
 * `Select`: Selects an object.
 * `Recomp`: Goes to Haven and recomps at Jeeves.
-* `Face <Direction>`: Faces the character in a specified direction (e.g., East, North).
+* `Face <Direction>`: Faces the character in a specified direction (e.g., East, North, Southwest).
 * `UCV`: Use the closest vendor.
 * `Tap Jump`: Performs a tap jump.
 * `ReadContracts`: Reads contracts in the inventory.
-
 * `Drop`: Drops the _targeted_item from your inventory.
 * `Critcheck`: Checks the critical hit chance of the selected target. Property 147.
 * `Unlock`: Attempts to unlock the closest door by trying it and debuffing it if needed.
@@ -96,7 +96,6 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `VendorExchange`: Exchanges items with a vendor.
 * `Junk`: DANGER! This will throw items away from your inventory, including all keys except T11 keys. This will also throw away those random items you get from Quests.
 * `Food`: This checks to see what 10k consumables are missing.
-* `Coords`: Displays the character's current coordinates.
 * `Equip <monster>`: Equips specified items for a monster. Example, `#equip Banderling` will equip items to fight a Banderling.
 * `Craft`: Crafts items using specified materials.
 * `Watchlist`: Adds a character to the death watchlist.
@@ -151,6 +150,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 
 These keywords are used for general navigation are used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
+* `Vincadi`: Navigates to Vincadi, the Virindi to trade in masks.
 * `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
 * `Varetha`: Navigates to Varetha.
 * `Golem`: Navigates to the Golem killing area via /fachub.
@@ -158,7 +158,7 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Delegate`: Navigates to the Delegate that is part of the Rage quest.
 * `Millicent`: Navigates to Millicent.
 * `Shreth`: Navigates to the Shreth dungeon.
-* `Title`: Navigates to title*related areas.
+* `Title`: Navigates to the Title Tent in Qalabar.
 * `Lum`: Displays current lum augmentations and takes you to Asheron's Castle _if_ you have the amount of lum.
 * `Daiymo`: Navigates to Hoshino and goes to the particular Daiymo that could spawn based on time of day.
 * `BlueLady`: Navigates to the initial Cactus at the Bluelady quest in Neftet.
@@ -260,7 +260,61 @@ These keywords are used for subway navigation and used with `#navto`. Example, `
 * `Thrungus Hole`: Navigates to the Thrungus Hole.
 * `Crater Village`: Navigates to the Crater Village.
 
+### Town Network Navigation
+
+These keywords are used for town navigation and used with `#navto`. Example, `#navto Vincadi`, `#navto Yaraq`
+
+* `Eastham`: Navigates to Eastham.
+* `Eastham Mask Maker`: Navigates to Eastham Mask Maker.
+* `Ahurenga`: Navigates to Ahurenga.
+* `Al-Arqas`: Navigates to Al-Arqas.
+* `Al-Jalima`: Navigates to Al-Jalima.
+* `Arwic`: Navigates to Arwic.
+* `Baishi`: Navigates to Baishi.
+* `Bluespire`: Navigates to Bluespire.
+* `Cragstone`: Navigates to Cragstone.
+* `Danby's Outpost`: Navigates to Danby's Outpost.
+* `Dryreach`: Navigates to Dryreach.
+* `Eastwatch`: Navigates to Eastwatch.
+* `Fiun Outpost`: Navigates to Fiun Outpost.
+* `Freehold`: Navigates to Freehold.
+* `Greenspire`: Navigates to Greenspire.
+* `Hebian-to`: Navigates to Hebian-to.
+* `Holtburg`: Navigates to Holtburg.
+* `Kara`: Navigates to Kara.
+* `Khayyaban`: Navigates to Khayyaban.
+* `Kryst`: Navigates to Kryst.
+* `Lin Portal`: Navigates to Lin Portal.
+* `Linvak Tukal`: Navigates to Linvak Tukal.
+* `Lytelthorpe`: Navigates to Lytelthorpe.
+* `Mayoi`: Navigates to Mayoi.
+* `Nanto`: Navigates to Nanto.
+* `Neydissa`: Navigates to Neydissa.
+* `Oolutanga's Refuge`: Navigates to Oolutanga's Refuge.
+* `Redspire`: Navigates to Redspire.
+* `Plateau`: Navigates to Plateau.
+* `Qalaba'r`: Navigates to Qalaba'r.
+* `Rithwic`: Navigates to Rithwic.
+* `Samsur`: Navigates to Samsur.
+* `Sanamar`: Navigates to Sanamar.
+* `Sawato`: Navigates to Sawato.
+* `Shoushi`: Navigates to Shoushi.
+* `Silyun`: Navigates to Silyun.
+* `Stonehold`: Navigates to Stonehold.
+* `Tethana`: Navigates to Tethana.
+* `Timaru`: Navigates to Timaru.
+* `Tou-Tou`: Navigates to Tou-Tou.
+* `Tufa`: Navigates to Tufa.
+* `Uziz`: Navigates to Uziz.
+* `Westwatch`: Navigates to Westwatch.
+* `Xarabydun`: Navigates to Xarabydun.
+* `Yanshi`: Navigates to Yanshi.
+* `Yaraq`: Navigates to Yaraq.
+* `Zaikhal`: Navigates to Zaikhal.
+
 ## Special Commands
+
+### Watchlist
 
 The watchlist is used for your players to watch for deaths and recall if it sees any.
 
@@ -276,7 +330,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named `charactername`, which is the default.
 * `#mode off` Turns off active mode, leaves everything else.
 
-#### Current Modes
+#### Current Available Modes
 
 * `#mode dino`: Puts your characters in dino mode, which enables recalling on death by any member of your team.
 * `#mode dragon`: Puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
@@ -290,3 +344,11 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#mode bb`: This is mode ButterBow.
 * `#mode VR`: Meant for Viridian Rise.
 * `#mode Bow`: Switches everyone except for mages to their Bow profile.
+
+### Patrol
+
+Patrol is a function that is an all encompassing system to do UCM. It has the leader take command and start going on a path. The others will follow and turn on.
+
+#### Current Patrol Modes
+
+* `#patrol beach`: This is a navigation route that follows the beach at Dino island.
