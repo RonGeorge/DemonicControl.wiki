@@ -53,10 +53,9 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `Fellow`: Manages fellowship creation and invitations.
 - `Drop`: Drops a specified item.
 - `Critcheck`: Checks the critical hit chance of the selected target.
-- `Unlock`: Attempts to unlock doors.
-- `SummonPrimary`: Summons a primary portal.
-- `SummonSecondary`: Summons a secondary portal.
-- `FindLeader`: Finds and follows the fellowship leader.
+- `Unlock`: Attempts to unlock doors by trying it and debuffing it if needed.
+- `sum<#><a|b>`: Summons a portal based on your character list. Without looking at the _charlist_ you can just experiment with this command to see who summons it. These commands are on the _Portals_ tab of Chaos. Examples, `#action sum1a` - Summons the primary portal of your 1st character in the list, `#action sum2b` - Summons the secondary portal of your 2nd character in the list.
+- `FindLeader`: Looks in the vicinity for the established _PatrolLeader_.
 - `LumCheck`: Tells the Aura of the Worlds, Aura of Valor, Aura of Purity and Aura of Destruction of the character.
 - `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
 - `Range`: Displays the distance to the selected target.
