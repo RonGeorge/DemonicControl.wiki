@@ -17,6 +17,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#bite <1-9>` this will sort that particular pack, by number, of its critical strike chance (property 147).
 
 ### Action Commands
+Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
 - `All On`: Enables all features (buffing, navigation, looting, combat).
 - `All Off`: Disables all features (buffing, navigation, looting, combat).
@@ -110,9 +111,11 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
 
 ### Quest Commands
+Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
+- `Bear`: Automates the "Bear" quest.
 - `Doll`: Automates the "Doll" quest.
-- `Golem`: Handles the Golem-related quests, including heart collection and turn-in.
+- `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts.
 - `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
 - `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection.
 - `Shreth`: Handles the Shreth quest, including NPC interactions.
@@ -123,7 +126,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 - `Tou-Tou Killtasks`: Automates Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
 - `Graveyard Killtasks`: Handles Graveyard kill tasks, including Wight and Spirit hunts.
 - `Rynthid Killtasks`: Manages Rynthid kill tasks, including NPC interactions.
-- `Teth`: Automates Teth-related quests, including Wasp and Skeleton hunts.
+- `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
 
 ## Navigation Keywords
 ### General Navigation
@@ -191,7 +194,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 - `Trophy Smith`: Navigates to trophy smiths.
 - `Curator`: Navigates to curators.
 
-### Sub Navigation
+### Subway Navigation
 
 - `Asheron's Castle`: Navigates to Asheron's Castle.
 - `Candeth Keep Subway`: Navigates to the Candeth Keep Subway.
