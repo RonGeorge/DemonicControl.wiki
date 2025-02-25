@@ -16,7 +16,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 * `#sort <1-9>` this will sort whichever pack you say by number. The packs are numbered top to bottom, from 1 to 9.
 * `#bite <1-9>` this will sort that particular pack, by number, of its critical strike chance (property 147).
 
-### Action Commands
+## Action Commands
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
 - `All On`: Enables all features (buffing, navigation, looting, combat).
@@ -104,13 +104,13 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 - `ID`: Clears bugged states.
 - `Reset`: Resets the navigation state.
 
-### Special Commands
+## Special Commands
 * `#demonset watchlist` - this lists the current watchlist
 * `#demonset watchlist clear` this will remove all names from the watchlist
 * `#demonset watchlist Name` this adds the Name to the watchlist.
 * `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
 
-### Quest Commands
+## Quest Commands
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
 - `Curator`: You should use `#navto curator` to get to the Curator and then after you pick up a shard, use `#quest Curator` to hand them in.
