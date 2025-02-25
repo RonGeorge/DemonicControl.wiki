@@ -1,249 +1,260 @@
-Demonic Control meta control script for Asheron's Call.
+# Demonic Control Wiki
 
-
-# Commands
+## Commands
 
 ### Configuration Settings
-`#demonset <setting> <keyword>` - this is how you change settings that will be persistent across your characters.
-* `#demonset config` - this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that you are using `Demonic11.utl`for your loot profile.
-* `#demonset fellowname <name>` - this is the command to set a custome name for your Fellowship when its created. This is `Demonic` by default.
-* `#demonset lootprofile <name>` - this is the command to set a custom name for your Loot Profile when its created. This is `Demonic11` by default.
-* `#demonset fastloot <name>` - this is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
-* `#demonset persistent <true/false>` - this is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
+
+`#demonset <setting> <keyword>` * this is how you change settings that will be persistent across your characters.
+
+* `#demonset config` * this is the basic command to show you the configuration settings you have already set or are at default. The output of the command shows you the keyword and the setting. Such as `lootprofile = Demonic11` means that you are using `Demonic11.utl`for your loot profile.
+* `#demonset fellowname <name>` * this is the command to set a custome name for your Fellowship when its created. This is `Demonic` by default.
+* `#demonset lootprofile <name>` * this is the command to set a custom name for your Loot Profile when its created. This is `Demonic11` by default.
+* `#demonset fastloot <name>` * this is the command to set a custom name for your Fast Loot Profile when its created. This is `RaresOnly` by default.
+* `#demonset persistent <true/false>` * this is the command to enable persistant joining. When this is activated if a character crashes, it will see if the other characters are in a fellow and if so, will ask to join.
 
 ## Special One Word Commands
+
 All these commands begin with `#`
-- `spellcheck` - This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
-- `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw).
-- `DPS`: Calculates the DPS of the selected melee weapon.
-- `FindGroup`: Finds a group to join by scanning all characters around you if you are not in one already.
-- `id`: This begins ID'ing every object in your inventory and clears bugged items.
-- `Gamble`: This will run you to the Gambling hut on Dino island and begin feeding it low stakes tokens.
-- `DD`: Will tell everyone to drop the _selected item_ from your inventory.
+
+* `spellcheck` * This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
+
+* `ap`: This performs the autopack function. You must have a loot profile named after your character in the documents/magtools folder for this to function properly. [Here is a video of it](https://www.youtube.com/watch?v=8qQqz8WF3Kw).
+* `DPS`: Calculates the DPS of the selected melee weapon.
+* `FindGroup`: Finds a group to join by scanning all characters around you if you are not in one already.
+* `id`: This begins ID'ing every object in your inventory and clears bugged items.
+* `Gamble`: This will run you to the Gambling hut on Dino island and begin feeding it low stakes tokens.
+* `DD`: Will tell everyone to drop the _selected item_ from your inventory.
 
 ## Action Commands
+
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
-- `All On`: Enables all features (buffing, navigation, looting, combat).
-- `All Off`: Disables all features (buffing, navigation, looting, combat).
-- `Follow`: Follows a specified leader.
-- `Stay`: Stops following and stays in place.
-- `Nav Only`: Enables navigation only, disables other features.
-- `Forcebuff`: Forces buffing to occur.
-- `Combat On`: Enables combat.
-- `Combat Off`: Disables combat.
-- `Nav Off`: Disables navigation.
-- `Nav On`: Enables navigation.
-- `Rares Only`: Loots only rare corpses.
-- `Loot All`: Loots all corpses.
-- `Buff On`: Enables buffing.
-- `Buff Off`: Disables buffing.
-- `Portal`: Use closest portal.
-- `NPC`: Use closest NPC.
-- `Vendor`: Interacts with vendors.
-- `Medkits`: Manages healing kits, including purchasing at Asheron's Castle if needed.
-- `AFK`: Sets the character to AFK mode.
-- `Select`: Selects an object.
-- `Recomp`: Goes to Haven and recomps at Jeeves.
-- `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
-- `Disband`: Disbands the fellowship if the character is the leader.
-- `UCV`: Use the closest vendor.
-- `Tap Jump`: Performs a tap jump.
-- `ReadContracts`: Reads contracts in the inventory.
-- `Fellow`: Manages fellowship creation and invitations.
-- `Drop`: Drops a specified item.
-- `Critcheck`: Checks the critical hit chance of the selected target.
-- `Unlock`: Attempts to unlock doors by trying it and debuffing it if needed.
-- `sum<#><a|b>`: Summons a portal based on your character list. Without looking at the _charlist_ you can just experiment with this command to see who summons it. These commands are on the _Portals_ tab of Chaos. Examples, `#action sum1a` - Summons the primary portal of your 1st character in the list, `#action sum2b` - Summons the secondary portal of your 2nd character in the list.
-- `FindLeader`: Looks in the vicinity for the established _PatrolLeader_.
-- `LumCheck`: Tells the Aura of the Worlds, Aura of Valor, Aura of Purity and Aura of Destruction of the character.
-- `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
-- `Range`: Displays the distance to the selected target.
-- `Armor`: This will spit out a complete list of Resistances and Armor Resistances of the selected creature. If you have not ID'd the critter it will be all 0s.
-- `Millicent`: You should use `#navto millicent` first and then when in front of her, use this to begin trading items to her pet.
-- `BuyRage`: This will run you to the fortress vendor to Buy Rage potions for the Rage Quest.
-- `ParagonBuy`: This puts all 50 Paragon gems in your BUY window, but does not purchase them.
-- `ParagonApply`: Apply the first gem to your weapon, then select it and run this command. It begins the arduous task of applying all 49 gems to it.
-- `VendorExchange`: Exchanges items with a vendor.
-- `Junk`: Manages junk items.
-- `Food`: Manages food items.
-- `Pong`: Handles pong-related navigation.
-- `FindGroup`: Finds a group for questing.
-- `SkillCheck`: Checks the character's skills.
-- `Sort`: Sorts inventory items.
-- `Bite`: Handles bite-related actions.
-- `Mule`: Manages mule-related actions.
-- `SpellCheck`: Checks known spells.
-- `Reveal`: Reveals hidden objects.
-- `Coords`: Displays the character's current coordinates.
-- `Refill`: Refills summons.
-- `Equip`: Equips specified items.
-- `Mode`: Sets the character's mode (e.g., combat, peace).
-- `QuestCheck`: Checks quest progress.
-- `Echo`: Echoes a message in chat.
-- `Navto`: Navigates to a specified location.
-- `Optset`: Sets VTank options.
-- `Action`: Performs a specified action.
-- `Jump`: Jumps to a specified location.
-- `Ext`: Handles extension-related actions.
-- `Craft`: Crafts items using specified materials.
-- `Where`: Displays the character's current location.
-- `Goto`: Navigates to specified coordinates.
-- `Cometome`: Asks another character to come to the current location.
-- `Chase`: Chases a specified target.
-- `Watchlist`: Adds a character to the death watchlist.
-- `Leader`: Sets the fellowship leader.
-- `Recruit`: Recruits a character to the fellowship.
-- `Invite`: Invites a character to the fellowship.
-- `Critlist`: Displays the critical hit list.
-- `Rareon`: Enables rare tracking.
-- `Rareoff`: Disables rare tracking.
-- `Patrol`: Sets the character to patrol mode.
-- `Reset`: Resets the navigation state.
+* `All On`: Enables all features (buffing, navigation, looting, combat).
+* `All Off`: Disables all features (buffing, navigation, looting, combat).
+* `Follow`: Follows a specified leader.
+* `Stay`: Stops following and stays in place.
+* `Nav Only`: Enables navigation only, disables other features.
+* `Forcebuff`: Forces buffing to occur.
+* `Combat On`: Enables combat.
+* `Combat Off`: Disables combat.
+* `Nav Off`: Disables navigation.
+* `Nav On`: Enables navigation.
+* `Rares Only`: Loots only rare corpses.
+* `Loot All`: Loots all corpses.
+* `Buff On`: Enables buffing.
+* `Buff Off`: Disables buffing.
+* `Portal`: Use closest portal.
+* `NPC`: Use closest NPC.
+* `Medkits`: Manages luminance healing kits, including purchasing at Asheron's Castle if needed.
+* `AFK`: Sets the character to AFK mode.
+* `Select`: Selects an object.
+* `Recomp`: Goes to Haven and recomps at Jeeves.
+* `Face [Direction]`: Faces the character in a specified direction (e.g., East, North).
+* `Disband`: Disbands the fellowship if the character is the leader.
+* `UCV`: Use the closest vendor.
+* `Tap Jump`: Performs a tap jump.
+* `ReadContracts`: Reads contracts in the inventory.
+* `Fellow`: Manages fellowship creation and invitations.
+* `Drop`: Drops the _targeted_item from your inventory.
+* `Critcheck`: Checks the critical hit chance of the selected target. Property 147.
+* `Unlock`: Attempts to unlock the closest door by trying it and debuffing it if needed.
+* `sum<#><a|b>`: Summons a portal based on your character list. Without looking at the _charlist_ you can just experiment with this command to see who summons it. These commands are on the _Portals_ tab of Chaos. Examples, `#action sum1a` Summons the primary portal of your 1st character in the list, `#action sum2b` Summons the secondary portal of your 2nd character in the list.
+* `FindLeader`: Looks in the vicinity for the established _PatrolLeader_.
+* `LumCheck`: Tells the Aura of the Worlds, Aura of Valor, Aura of Purity and Aura of Destruction of the character.
+* `MoneyCount`: Displays the amount of MMDs (Trade Notes) in the inventory.
+* `Range`: Displays the distance to the selected target.
+* `Armor`: This will spit out a complete list of Resistances and Armor Resistances of the selected creature. If you have not ID'd the critter it will be all 0s.
+* `Millicent`: You should use `#navto millicent` first and then when in front of her, use this to begin trading items to her pet.
+* `BuyRage`: This will run you to the fortress vendor to Buy Rage potions for the Rage Quest.
+* `ParagonBuy`: This puts all 50 Paragon gems in your BUY window, but does not purchase them.
+* `ParagonApply`: Apply the first gem to your weapon, then select it and run this command. It begins the arduous task of applying all 49 gems to it.
+* `VendorExchange`: Exchanges items with a vendor.
+* `Junk`: DANGER! This will throw items away from your inventory, including all keys except T11 keys. This will also throw away those random items you get from Quests.
+* `Food`: Manages food items.
+* `Pong`: Handles pong*related navigation.
+* `FindGroup`: Finds a group for questing.
+* `SkillCheck`: Checks the character's skills.
+* `Sort`: Sorts inventory items.
+* `Bite`: Handles bite*related actions.
+* `Mule`: Manages mule*related actions.
+* `SpellCheck`: Checks known spells.
+* `Reveal`: Reveals hidden objects.
+* `Coords`: Displays the character's current coordinates.
+* `Refill`: Refills summons.
+* `Equip`: Equips specified items.
+* `Mode`: Sets the character's mode (e.g., combat, peace).
+* `QuestCheck`: Checks quest progress.
+* `Echo`: Echoes a message in chat.
+* `Navto`: Navigates to a specified location.
+* `Optset`: Sets VTank options.
+* `Action`: Performs a specified action.
+* `Jump`: Jumps to a specified location.
+* `Ext`: Handles extension*related actions.
+* `Craft`: Crafts items using specified materials.
+* `Where`: Displays the character's current location.
+* `Goto`: Navigates to specified coordinates.
+* `Cometome`: Asks another character to come to the current location.
+* `Chase`: Chases a specified target.
+* `Watchlist`: Adds a character to the death watchlist.
+* `Leader`: Sets the fellowship leader.
+* `Recruit`: Recruits a character to the fellowship.
+* `Invite`: Invites a character to the fellowship.
+* `Critlist`: Displays the critical hit list.
+* `Rareon`: Enables rare tracking.
+* `Rareoff`: Disables rare tracking.
+* `Patrol`: Sets the character to patrol mode.
+* `Reset`: Resets the navigation state.
 
 ## Quest Commands
+
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
-- `Curator`: You should use `#navto curator` to get to the Curator and then after you pick up a shard, use `#quest Curator` to hand them in.
-- `Bear`: Automates the "Bear" quest that starts in Holtburg.
-- `Doll`: Automates the "Doll" quest, which starts next to Bear.
-- `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts. Use `#navto golem` to run through the fachub to the area to kill the golems.
-- `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
-- `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection. Use `#navto bluelady` to get to the cactus and then run this command to start the quest.
-- `Shreth`: Handles the Shreth quest, including NPC interactions.
-- `Rage`: Gets you to the dungeon and grabs the killtasks.
-- `Neftet Killtasks`: Grabs Neftet kill tasks.
-- `Frozen Valley Killtasks`: Grabs Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
-- `Hoshino Killtasks`: Grabs Hoshino kill tasks, including NPC interactions.
-- `Tou-Tou Killtasks`: Grabs Tou-Tou kill tasks, including Grievver and Shadow Lord hunts.
-- `Graveyard Killtasks`: Grabs Graveyard kill tasks, including Wight and Spirit hunts.
-- `Rynthid Killtasks`: Grabs Rynthid kill tasks, including NPC interactions.
-- `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
+* `Curator`: You should use `#navto curator` to get to the Curator and then after you pick up a shard, use `#quest Curator` to hand them in.
+* `Bear`: Automates the "Bear" quest that starts in Holtburg.
+* `Doll`: Automates the "Doll" quest, which starts next to Bear.
+* `Golem`: This recalls to the fortress and hands in the 5 Golem Hearts. Use `#navto golem` to run through the fachub to the area to kill the golems.
+* `Mukkir`: Manages the Mukkir Slayer quest, including spear collection and boss fights.
+* `Bluelady`: Automates the Blue Lady quest, including cactus interactions and water collection. Use `#navto bluelady` to get to the cactus and then run this command to start the quest.
+* `Shreth`: Handles the Shreth quest, including NPC interactions.
+* `Rage`: Gets you to the dungeon and grabs the killtasks.
+* `Neftet Killtasks`: Grabs Neftet kill tasks.
+* `Frozen Valley Killtasks`: Grabs Frozen Valley kill tasks, including Gurog and Snow Tusker hunts.
+* `Hoshino Killtasks`: Grabs Hoshino kill tasks, including NPC interactions.
+* `Tou*Tou Killtasks`: Grabs Tou*Tou kill tasks, including Grievver and Shadow Lord hunts.
+* `Graveyard Killtasks`: Grabs Graveyard kill tasks, including Wight and Spirit hunts.
+* `Rynthid Killtasks`: Grabs Rynthid kill tasks, including NPC interactions.
+* `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
 
 ## Navigation Keywords
+
 ### General Navigation
+
 These keywords are used for general navigation are used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
-- `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
-- `Varetha`: Navigates to Varetha.
-- `Golem`: Navigates to Golem-related areas.
-- `RareVendor`: Navigates to the rare vendor.
-- `Millicent`: Navigates to Millicent.
-- `Shreth`: Navigates to Shreth-related areas.
-- `Title`: Navigates to title-related areas.
-- `Lum`: Navigates to luminance-related areas.
-- `Daiymo`: Navigates to Daiymo-related areas.
-- `BlueLady`: Navigates to Blue Lady-related areas.
-- `Grievvers`: Navigates to Grievver-related areas.
-- `Dogs`: Navigates to dog-related areas.
-- `Stipend`: Navigates to stipend-related areas.
-- `Buttersworth`: Navigates to Buttersworth.
-- `Tailoring Kits`: Navigates to tailoring kit vendors.
-- `Grocer`: Navigates to grocers.
-- `Alchemist`: Navigates to alchemists.
-- `Beachfort`: Navigates to Beachfort.
-- `Kendrick`: Navigates to Kendrick.
-- `Jeweler`: Navigates to jewelers.
-- `Barber`: Navigates to barbers.
-- `Peppermint`: Navigates to Peppermint-related areas.
-- `Currency Exchanger`: Navigates to currency exchangers.
-- `Vissidal`: Navigates to Vissidal.
-- `Wai Jhou`: Navigates to Wai Jhou.
-- `Candeth Keep`: Navigates to Candeth Keep.
-- `Master Mage`: Navigates to master mages.
-- `Ayan Baqur`: Navigates to Ayan Baqur.
-- `Singularity Caul`: Navigates to the Singularity Caul.
-- `Vslayer Staging Area`: Navigates to the Vslayer Staging Area.
-- `Rynthid Encampment`: Navigates to the Rynthid Encampment.
-- `Lifestone Recall`: Navigates to the lifestone recall point.
-- `Lifestone Sending`: Navigates to the lifestone sending point.
-- `Primary`: Navigates to the primary portal.
-- `Secondary`: Navigates to the secondary portal.
-- `Sanctuary`: Navigates to the sanctuary.
-- `Aphus Lassel`: Navigates to Aphus Lassel.
-- `Aerlinthe`: Navigates to Aerlinthe.
-- `Mount Lethe`: Navigates to Mount Lethe.
-- `Glenden Wood`: Navigates to Glenden Wood.
-- `Bur`: Navigates to Bur.
-- `Colosseum`: Navigates to the Colosseum.
-- `Graveyard`: Navigates to the graveyard.
-- `Paradox`: Navigates to Paradox-related areas.
-- `Gear Knight`: Navigates to Gear Knight-related areas.
-- `Facility Hub`: Navigates to the Facility Hub.
-- `Viridian Rise`: Navigates to Viridian Rise.
-- `Viridian Tree`: Navigates to the Viridian Tree.
-- `Society`: Navigates to society-related areas.
-- `WAL`: Navigates to WAL.
-- `Marketplace`: Navigates to the marketplace.
-- `House`: Navigates to the character's house.
-- `Hometown`: Navigates to the character's hometown.
-- `Mansion`: Navigates to the mansion.
-- `Holding`: Navigates to Aerbax's Holding.
-- `Vod`: Navigates to Vod.
-- `Ivory Crafter`: Navigates to ivory crafters.
-- `Collector`: Navigates to collectors.
-- `Stone Collector`: Navigates to stone collectors.
-- `Leather Crafter`: Navigates to leather crafters.
-- `Northwatch Castle`: Navigates to Northwatch Castle.
-- `Trophy Smith`: Navigates to trophy smiths.
-
+* `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
+* `Varetha`: Navigates to Varetha.
+* `Golem`: Navigates to the Golem killing area via /fachub.
+* `RareVendor`: Navigates to the rare vendor.
+* `Millicent`: Navigates to Millicent.
+* `Shreth`: Navigates to the Shreth dungeon.
+* `Title`: Navigates to title*related areas.
+* `Lum`: Displays current lum augmentations and takes you to Asheron's Castle _if_ you have the amount of lum.
+* `Daiymo`: Navigates to Hoshino and goes to the particular Daiymo that could spawn based on time of day.
+* `BlueLady`: Navigates to the initial Cactus at the Bluelady quest in Neftet.
+* `Grievvers`: Navigates to the Grievver dungeon at Fiun.
+* `Dogs`: Navigates to the Dogs dungeon.
+* `Stipend`: Takes you to haven and gets a stipend.
+* `Buttersworth`: Navigates to Buttersworth.
+* `Tailoring Kits`: Navigates to tailoring kit vendors.
+* `Grocer`: Navigates to grocers.
+* `Alchemist`: Navigates to alchemists.
+* `Beachfort`: Navigates to Beachfort.
+* `Kendrick`: Navigates to Kendrick.
+* `Jeweler`: Navigates to jewelers.
+* `Barber`: Navigates to barbers.
+* `Peppermint`: Navigates to the Peppermint dungeon.
+* `Currency Exchanger`: Navigates to currency exchangers.
+* `Vissidal`: Navigates to Vissidal.
+* `Wai Jhou`: Navigates to Wai Jhou.
+* `Candeth Keep`: Navigates to Candeth Keep.
+* `Master Mage`: Navigates to master mages.
+* `Ayan Baqur`: Navigates to Ayan Baqur.
+* `Singularity Caul`: Navigates to the Singularity Caul.
+* `Vslayer Staging Area`: Navigates to the Vslayer Staging Area.
+* `Rynthid Encampment`: Navigates to the Rynthid Encampment.
+* `Lifestone Recall`: Navigates to the lifestone recall point.
+* `Lifestone Sending`: Navigates to the lifestone sending point.
+* `Primary`: Navigates to the primary portal.
+* `Secondary`: Navigates to the secondary portal.
+* `Sanctuary`: Navigates to the sanctuary.
+* `Aphus Lassel`: Navigates to Aphus Lassel.
+* `Aerlinthe`: Navigates to Aerlinthe.
+* `Mount Lethe`: Navigates to Mount Lethe.
+* `Glenden Wood`: Navigates to Glenden Wood.
+* `Bur`: Navigates to Bur.
+* `Colosseum`: Navigates to the Colosseum.
+* `Graveyard`: Navigates to the graveyard.
+* `Paradox`: Navigates to Paradox*related areas.
+* `Gear Knight`: Navigates to Gear Knight*related areas.
+* `Facility Hub`: Navigates to the Facility Hub.
+* `Viridian Rise`: Navigates to Viridian Rise.
+* `Viridian Tree`: Navigates to the Viridian Tree.
+* `Society`: Navigates to society*related areas.
+* `WAL`: Navigates to WAL.
+* `Marketplace`: Navigates to the marketplace.
+* `House`: Navigates to the character's house.
+* `Hometown`: Navigates to the character's hometown.
+* `Mansion`: Navigates to the mansion.
+* `Holding`: Navigates to Aerbax's Holding.
+* `Vod`: Navigates to Vod.
+* `Ivory Crafter`: Navigates to ivory crafters.
+* `Collector`: Navigates to collectors.
+* `Stone Collector`: Navigates to stone collectors.
+* `Leather Crafter`: Navigates to leather crafters.
+* `Northwatch Castle`: Navigates to Northwatch Castle.
+* `Trophy Smith`: Navigates to trophy smiths.
 
 ### Subway Navigation
+
 These keywords are used for subway navigation and used with `#navto`. Example, `#navto Stonehold Portal`, `#navto Path of the Blind`
 
-- `Asheron's Castle`: Navigates to Asheron's Castle.
-- `Candeth Keep Subway`: Navigates to the Candeth Keep Subway.
-- `Withered Beach`: Navigates to Withered Beach.
-- `Aerlinthe Island Portal`: Navigates to the Aerlinthe Island Portal.
-- `Stonehold Portal`: Navigates to the Stonehold Portal.
-- `Abayar's Laboratory`: Navigates to Abayar's Laboratory.
-- `Humming Crystal Portal`: Navigates to the Humming Crystal Portal.
-- `Wilderness Citadel`: Navigates to the Wilderness Citadel.
-- `Ridge Citadel`: Navigates to the Ridge Citadel.
-- `Mountain Citadel`: Navigates to the Mountain Citadel.
-- `Desert Citadel`: Navigates to the Desert Citadel.
-- `Jungle Shadows`: Navigates to Jungle Shadows.
-- `Malignant Tabernacle`: Navigates to the Malignant Tabernacle.
-- `Venemous Nidus`: Navigates to the Venemous Nidus.
-- `Convergent Median`: Navigates to the Convergent Median.
-- `Portal to Tou-Tou`: Navigates to the Portal to Tou-Tou.
-- `Royal Tent`: Navigates to the Royal Tent.
-- `Frozen Valley`: Navigates to the Frozen Valley.
-- `Viridian Rise Access`: Navigates to Viridian Rise Access.
-- `Crystalline Crag`: Navigates to the Crystalline Crag.
-- `Empyrean Facility`: Navigates to the Empyrean Facility.
-- `Bandit Castle`: Navigates to the Bandit Castle.
-- `Hall of Metos`: Navigates to the Hall of Metos.
-- `Nexus Portal`: Navigates to the Nexus Portal.
-- `Black Spawn Dens`: Navigates to the Black Spawn Dens.
-- `Path of the Blind`: Navigates to the Path of the Blind.
-- `Egg Orchard`: Navigates to the Egg Orchard.
-- `Augmentation Realm`: Navigates to the Augmentation Realm.
-- `Insatiable Vault`: Navigates to the Insatiable Vault.
-- `Underground City`: Navigates to the Underground City.
-- `Mines of Despair`: Navigates to the Mines of Despair.
-- `Singularity Bore`: Navigates to the Singularity Bore.
-- `Black Death Catacombs`: Navigates to the Black Death Catacombs.
-- `Hidden Cavern`: Navigates to the Hidden Cavern.
-- `Creepy Canyon`: Navigates to the Creepy Canyon.
-- `Feeding Tubes`: Navigates to the Feeding Tubes.
-- `Dark Design`: Navigates to the Dark Design.
-- `Subway Surface`: Navigates to the Subway Surface.
-- `Thrungus Hole`: Navigates to the Thrungus Hole.
-- `Crater Village`: Navigates to the Crater Village.
+* `Asheron's Castle`: Navigates to Asheron's Castle.
+* `Candeth Keep Subway`: Navigates to the Candeth Keep Subway.
+* `Withered Beach`: Navigates to Withered Beach.
+* `Aerlinthe Island Portal`: Navigates to the Aerlinthe Island Portal.
+* `Stonehold Portal`: Navigates to the Stonehold Portal.
+* `Abayar's Laboratory`: Navigates to Abayar's Laboratory.
+* `Humming Crystal Portal`: Navigates to the Humming Crystal Portal.
+* `Wilderness Citadel`: Navigates to the Wilderness Citadel.
+* `Ridge Citadel`: Navigates to the Ridge Citadel.
+* `Mountain Citadel`: Navigates to the Mountain Citadel.
+* `Desert Citadel`: Navigates to the Desert Citadel.
+* `Jungle Shadows`: Navigates to Jungle Shadows.
+* `Malignant Tabernacle`: Navigates to the Malignant Tabernacle.
+* `Venemous Nidus`: Navigates to the Venemous Nidus.
+* `Convergent Median`: Navigates to the Convergent Median.
+* `Portal to Tou*Tou`: Navigates to the Portal to Tou*Tou.
+* `Royal Tent`: Navigates to the Royal Tent.
+* `Frozen Valley`: Navigates to the Frozen Valley.
+* `Viridian Rise Access`: Navigates to Viridian Rise Access.
+* `Crystalline Crag`: Navigates to the Crystalline Crag.
+* `Empyrean Facility`: Navigates to the Empyrean Facility.
+* `Bandit Castle`: Navigates to the Bandit Castle.
+* `Hall of Metos`: Navigates to the Hall of Metos.
+* `Nexus Portal`: Navigates to the Nexus Portal.
+* `Black Spawn Dens`: Navigates to the Black Spawn Dens.
+* `Path of the Blind`: Navigates to the Path of the Blind.
+* `Egg Orchard`: Navigates to the Egg Orchard.
+* `Augmentation Realm`: Navigates to the Augmentation Realm.
+* `Insatiable Vault`: Navigates to the Insatiable Vault.
+* `Underground City`: Navigates to the Underground City.
+* `Mines of Despair`: Navigates to the Mines of Despair.
+* `Singularity Bore`: Navigates to the Singularity Bore.
+* `Black Death Catacombs`: Navigates to the Black Death Catacombs.
+* `Hidden Cavern`: Navigates to the Hidden Cavern.
+* `Creepy Canyon`: Navigates to the Creepy Canyon.
+* `Feeding Tubes`: Navigates to the Feeding Tubes.
+* `Dark Design`: Navigates to the Dark Design.
+* `Subway Surface`: Navigates to the Subway Surface.
+* `Thrungus Hole`: Navigates to the Thrungus Hole.
+* `Crater Village`: Navigates to the Crater Village.
 
 ## Special Commands
-* `#demonset watchlist` - this lists the current watchlist
+
+* `#demonset watchlist` * this lists the current watchlist
 * `#demonset watchlist clear` this will remove all names from the watchlist
 * `#demonset watchlist Name` this adds the Name to the watchlist.
 * `#demonset watchlist target` this will add whoever you have targeted into the watchlist.
 
 ### Modes
-Modes are really just easy ways to change profiles for all of your characters at the same time. The format of profiles is <charactername>-<modename>. The character name must be exact, capitalization is important. If you want the meta to create the profiles for you, go into a mode and allow it a few minutes to create the default filled profile. Then you can go in and edit it.
-* `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named <charactername>, which is the default.
+
+Modes are really just easy ways to change profiles for all of your characters at the same time. The format of profiles is `charactername-modename`, example `Ron-Bow`. The character name must be exact, capitalization is important. If you want the meta to create the profiles for you, go into a mode and allow it a few minutes to create the default filled profile. Then you can go in and edit it.
+
+* `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named `charactername`, which is the default.
 * `#mode dino` puts your characters in dino mode, which enables recalling on death by any member of your team.
 * `#mode dragon` puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
 
 ### Sorting
+
 * `#sort <1-9>` this will sort whichever pack you say by number. The packs are numbered top to bottom, from 1 to 9.
 * `#bite <1-9>` this will sort that particular pack, by number, of its critical strike chance (property 147).
