@@ -57,6 +57,7 @@ NOTE: Muling only uses the main character's inventory and the top 3 backpacks.
 
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
+* `InvokerCheck`: Does a quick check to see if you have received all of the Invoker Stone titles.
 * `All On`: Enables all features (buffing, navigation, looting, combat).
 * `All Off`: Disables all features (buffing, navigation, looting, combat).
 * `Follow`: Follows a specified leader.
@@ -97,12 +98,11 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 * `Junk`: DANGER! This will throw items away from your inventory, including all keys except T11 keys. This will also throw away those random items you get from Quests.
 * `Food`: This checks to see what 10k consumables are missing.
 * `Equip <monster>`: Equips specified items for a monster. Example, `#equip Banderling` will equip items to fight a Banderling.
-* `Craft`: Crafts items using specified materials.
+* `Craft <item1> <item2>`: Crafts items using specified materials.
 * `Watchlist`: Adds a character to the death watchlist.
 * `Critlist`: Displays the critical hit list.
 * `Rareon`: Enables rare tracking.
 * `Rareoff`: Disables rare tracking.
-* `Patrol`: Sets the character to patrol mode.
 * `Reset`: Resets the navigation state.
 
 ### Action Navigation Commands
