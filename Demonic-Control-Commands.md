@@ -34,7 +34,7 @@ All these commands begin with `#`. These commands could be used for testing and 
 
 ### Muling and Sorting
 
-#### Muling makes use of the mudsort plugin. You put the mule character in between the other two characters. The mule character should not be running DemonicControl. The characters on either side run commands and they will both hand the appropriate items to the mule. After issuing the command, the characters muling items will ask for a confirmation, just say `yes` or `no`
+Muling makes use of the mudsort plugin. You put the mule character in between the other two characters. The mule character should not be running DemonicControl. The characters on either side run commands and they will both hand the appropriate items to the mule. After issuing the command, the characters muling items will ask for a confirmation, just say `yes` or `no`
 
 NOTE: Muling only uses the main character's inventory and the top 3 backpacks.
 
@@ -48,7 +48,7 @@ NOTE: Muling only uses the main character's inventory and the top 3 backpacks.
 * `#mule jewelry`: Moves all jewelry to the closest player.
 * `#mule wands`: Moves all wands to the closest player.
 
-#### Sorting uses the mudsort plugin to sort individual packs numbered from 0 as your main, to 1 at the top down to 9 at the bottom
+Sorting uses the mudsort plugin to sort individual packs numbered from 0 as your main, to 1 at the top down to 9 at the bottom
 
 * `#sort <pack>`: This will sort the packs from 0 to 9. Example, `#sort 1` would sort your top backpack.
 * `#bite <pack>` this will sort that particular pack, by number, of its critical strike chance (property 147). Example, `#bite 1` would sort your top backpack by property 147.
