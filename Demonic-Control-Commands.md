@@ -162,8 +162,6 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Lum`: Displays current lum augmentations and takes you to Asheron's Castle _if_ you have the amount of lum.
 * `Daiymo`: Navigates to Hoshino and goes to the particular Daiymo that could spawn based on time of day.
 * `BlueLady`: Navigates to the initial Cactus at the Bluelady quest in Neftet.
-* `Grievvers`: Navigates to the Grievver dungeon at Fiun.
-* `Dogs`: Navigates to the Dogs dungeon.
 * `Stipend`: Takes you to haven and gets a stipend.
 * `Buttersworth`: Navigates to Buttersworth.
 * `Tailoring Kits`: Navigates to tailoring kit vendors.
@@ -172,8 +170,7 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Beachfort`: Navigates to Beachfort.
 * `Kendrick`: Navigates to Kendrick.
 * `Jeweler`: Navigates to jewelers.
-* `Barber`: Navigates to barbers.
-* `Peppermint`: Navigates to the Peppermint dungeon.
+* `Barber`: Navigates to the barber.
 * `Currency Exchanger`: Navigates to currency exchangers.
 * `Vissidal`: Navigates to Vissidal.
 * `Wai Jhou`: Navigates to Wai Jhou.
@@ -215,6 +212,23 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Northwatch Castle`: Navigates to Northwatch Castle.
 * `Trophy Smith`: Navigates to trophy smiths.
 
+### Whispering Chapterhouse Navigation (level 400 and below dungeons)
+
+* `Dungeon Mei`: Navigates to Dungeon Mei, used in #navto Shreth
+* `Dungeon Fern`: Navigates to Dungeon Fern, used in `#quest bear`
+* `Grievvers`: Navigates to Grievver Fortress. _(updated)_
+* `Dogs`: Navigates to Dogs, Deserted Barracks. _(updated)_
+* `Path of the Blind`: Navigates to Path of the Blind.
+* `Tainted Grotto`: Navigates to Tainted Grotto.
+* `Ridge Citadel`: Navigates to Ridge Citadel. _(updated)_
+* `Peppermint Factory`: Navigates to the Peppermint dungeon. _(updated)_
+
+### Teth Navigation (level 400 and above dungeons)
+
+* `Banderlings`: Navigates to Banderling Hut.
+* `Mountain Citadel`: Navigates to Mountain Citadel _(updated)_
+* `Holding`: Navigates to the Holding Dungeon, used in the Rage quest. _(updated)_
+
 ### Subway Navigation
 
 These keywords are used for subway navigation and used with `#navto`. Example, `#navto Stonehold Portal`, `#navto Path of the Blind`
@@ -244,7 +258,6 @@ These keywords are used for subway navigation and used with `#navto`. Example, `
 * `Hall of Metos`: Navigates to the Hall of Metos.
 * `Nexus Portal`: Navigates to the Nexus Portal.
 * `Black Spawn Dens`: Navigates to the Black Spawn Dens.
-* `Path of the Blind`: Navigates to the Path of the Blind.
 * `Egg Orchard`: Navigates to the Egg Orchard.
 * `Augmentation Realm`: Navigates to the Augmentation Realm.
 * `Insatiable Vault`: Navigates to the Insatiable Vault.
