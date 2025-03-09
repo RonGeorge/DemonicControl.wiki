@@ -128,6 +128,13 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
+* `Dragon`: Takes you to Dragon island and grabs the quests.
+* `Dino`: Take you to the island and grab the quests.
+* `Queen`: Needs to be started at the BDC drop. This will run you to the egg room, then to the portal room.
+* `Buttersworth`: Almost fully automated, this will begin the Buttersworth route stopping at bosses needed to pick up items.
+* `Megamaw`: Goes on the island and gets the Megamaw and egg quest.
+* `FortBSD`: Interacts with the NPC for TethBSD and will also complete it.
+* `TethBSD`: Interacts with the NPC for TethBSD and will also complete it.
 * `Curator`: You should use `#navto curator` to get to the Curator and then after you pick up a shard, use `#quest Curator` to hand them in.
 * `Bear`: Automates the "Bear" quest that starts in Holtburg.
 * `Doll`: Automates the "Doll" quest, which starts next to Bear.
@@ -143,6 +150,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 * `Graveyard Killtasks`: Grabs Graveyard kill tasks, including Wight and Spirit hunts.
 * `Rynthid Killtasks`: Grabs Rynthid kill tasks, including NPC interactions.
 * `Teth`: This goes to your primary recall (which should be Rats surface) and then interacts with the Teth NPCs getting the killtasks.
+* `Singularity`: This will begin and run the Singularity quest for you.
 
 ## Navigation Keywords
 
@@ -150,6 +158,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 
 These keywords are used for general navigation are used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
+* `Drunken Madman`: Takes you to the madman.
 * `Vincadi`: Navigates to Vincadi, the Virindi to trade in masks.
 * `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
 * `Varetha`: Navigates to Varetha.
@@ -163,7 +172,7 @@ These keywords are used for general navigation are used with `#navto`. Example, 
 * `Daiymo`: Navigates to Hoshino and goes to the particular Daiymo that could spawn based on time of day.
 * `BlueLady`: Navigates to the initial Cactus at the Bluelady quest in Neftet.
 * `Stipend`: Takes you to haven and gets a stipend.
-* `Buttersworth`: Navigates to Buttersworth.
+* `Buttersworth`: Navigates to Buttersworth. _updated_
 * `Tailoring Kits`: Navigates to tailoring kit vendors.
 * `Grocer`: Navigates to grocers.
 * `Alchemist`: Navigates to alchemists.
@@ -345,6 +354,7 @@ Modes are really just easy ways to change profiles for all of your characters at
 
 #### Current Available Modes
 
+* `#mode bsd`: This is for the 2 BSD Tusker dungeons.
 * `#mode dino`: Puts your characters in dino mode, which enables recalling on death by any member of your team.
 * `#mode dragon`: Puts your team into dragon mode, but it meant to be used after dino mode, so it doesn't have a specific profile.
 * `#mode rats`: for the rats dungeon.
@@ -364,4 +374,5 @@ Patrol is a function that is an all encompassing system to do UCM. It has the le
 
 #### Current Patrol Modes
 
+* `#patrol`: If you do the #patrol command while in either TethBSD or FortBSD, the group will begin to roam the dungeon.
 * `#patrol beach`: This is a navigation route that follows the beach at Dino island.
