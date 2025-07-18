@@ -16,6 +16,14 @@ All commands are prefixed with `#` and are case insensitive.
 
 All these commands begin with `#`. These commands could be used for testing and they might be moved to action at a later date.
 
+* `8ball`: Tells your fortune.
+* `CSI`: This is a corpse detector for popular bosses. It will find the boss body and loot the unique item it has. I designed this to prevent the constant crouching loop from trying to loot over and over. Each of them grabs it and closes the body.
+* `dd`: Tells everyone to drop the _selected item_ from your inventory.
+* `givenpc`: Gives the selected item to the nearest NPC.
+* `givehim`: Gives the selected item to the selected player.
+* `left`: Lists the remaining kill tasks for the forge quest.
+* `vitals`: Sets vitals to default values.
+* `recruitteam`: Recruits your other two teammates.
 * `check`: Checks to see what quests are available. `checkg` Checks blank augmentation gem timers. `checku` Updates the Quest timers.
 * `skillcheck`: This checks all of your character's augmentations xp and luminance against the totals you should have at the end of all augments.
 * `spellcheck`: This will check your character for missing spells based on specialized skills and typical damage protections. This is handy for building suits.
@@ -38,6 +46,7 @@ Muling makes use of the mudsort plugin. You put the mule character in between th
 
 NOTE: Muling only uses the main character's inventory and the top 3 backpacks.
 
+* `quit, stop`: Exits the mule state.
 * `#mule packer`: This moves all items from your main inventory to the top 3 backpacks.
 * `#mule celdon`: This automatically moves all armor named Celdon to the closest player.
 * `#mule keys`: Moves all the Primal keys to the closest player.
@@ -57,6 +66,20 @@ Sorting uses the mudsort plugin to sort individual packs numbered from 0 as your
 
 Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`.
 
+* `Backpack Open`: Opens the backpack.
+* `cell`: Displays the current cell.
+* `class`: Displays the character's class.
+* `fpo`: Face portal and open.
+* `gemcheck`: Checks for gems.
+* `gemcount`: Counts gems.
+* `givemark`: Gives a mark to a player.
+* `knorrgem`: Gives a knorr gem.
+* `loot all`: Loots all items.
+* `loot off`: Turns off looting.
+* `nanners`: Counts nanners.
+* `pong`: Plays pong.
+* `ucp`: Use closest portal.
+* `vtp`: Dumps vtank properties.
 * `InvokerCheck`: Does a quick check to see if you have received all of the Invoker Stone titles.
 * `All On`: Enables all features (buffing, navigation, looting, combat).
 * `All Off`: Disables all features (buffing, navigation, looting, combat).
@@ -128,6 +151,8 @@ Action Commands begin with `#action`, examples, `#action reveal`, `#action junk`
 
 Quest commands begin with `#quest` and each one might have unique properties or actions associated with it. Generally `#navto` commands get you to the place and `#quest` commands interact with the NPCs. Generally if you want to do a quest, you will do the #navto command first if there is one, or do the #quest command.
 
+* `Tusker Tusk`: Starts the Tusker Tusk quest in the Lyceum.
+* `Jester`: Starts the Jester adventure quest.
 * `Dragon`: Takes you to Dragon island and grabs the quests.
 * `Dino`: Take you to the island and grab the quests.
 * `Queen`: Needs to be started at the BDC drop. This will run you to the egg room, then to the portal room.
@@ -158,6 +183,7 @@ Quest commands begin with `#quest` and each one might have unique properties or 
 
 These keywords are used for general navigation are used with `#navto`. Example, `#navto Varetha`, `#navto Dogs`
 
+* `Lyceum`: Takes you to Lyceum.
 * `Drunken Madman`: Takes you to the madman.
 * `Vincadi`: Navigates to Vincadi, the Virindi to trade in masks.
 * `Curator`: Navigates to the Curator. If someone has dropped the columns within the past hour, this will not work.
@@ -349,6 +375,12 @@ The watchlist is used for your players to watch for deaths and recall if it sees
 
 Modes are really just easy ways to change profiles for all of your characters at the same time. The format of profiles is `charactername-modename`, example `Ron-Bow`. The character name must be exact, capitalization is important. If you want the meta to create the profiles for you, go into a mode and allow it a few minutes to create the default filled profile. Then you can go in and edit it.
 
+* `vortex`: Sets the mode to vortex.
+* `defend`: Sets the mode to defend.
+* `ugs`: Sets the mode to ugs.
+* `citadel`: Sets the mode to citadel.
+* `elemental`: Sets the mode to elemental.
+* `no`: Disables the active mode.
 * `#mode reset` this deletes variables pertaining to modes and resets your character to a profile named `charactername`, which is the default.
 * `#mode off` Turns off active mode, leaves everything else.
 
